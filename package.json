@@ -19,7 +19,7 @@
     "test:handoff:frozen": "node tools/masterbook/r19-handoff-verify.mjs",
     "test:security": "node tools/check-client-boundary.mjs",
     "check": "npm run lint && npm run typecheck && npm test && npm run build && npm run test:security",
-    "r19:compile": "node tools/masterbook/r19-compiler.mjs",
+    "sources:verify": "python3 -B tools/masterbook/final_edition.py",
     "r19:test": "vitest run tests/unit/r19-corpus.test.ts tests/unit/r19-objectives.test.ts tests/unit/r19-contract.test.ts",
     "r19:objectives": "node tools/masterbook/r19-objectives.mjs",
     "r19:contract": "node tools/masterbook/r19-contract.mjs",

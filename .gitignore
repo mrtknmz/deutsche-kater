@@ -21,3 +21,6 @@ artifacts/db-test-results/*.log
 artifacts/**/*.secret.*
 .vercel
 .env*
+
+# Local source PDFs
+Deutsch *Final Edition - *.pdf

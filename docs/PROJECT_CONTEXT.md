@@ -4,7 +4,7 @@ Current proof: [R19 execution status](R19_EXECUTION_STATUS.md), [P59 release](..
 
 The private application serves mert and kardelen, with the existing gated test-member exception. Preserve Deutscher Kater and both canonical hosts: https://deutscher-kater.vercel.app and https://deutscher-kater.pages.dev. Shared material and private per-member state are separate. No public registration.
 
-R19 is the sole active course source: 16 chapters, 183 topics, 2337 source nodes, 58 tables and 6 diagrams; 404 learning objectives and 446 activities. Every topic is readable in full. The learner controls study depth and repetition. Legacy Goethe/FSP routes redirect to the current curriculum; old exam counts/readiness rules are historical. Do not restage or delete that corpus again.
+Only the two corrected Final Edition PDFs listed in [the input manifest](../tools/masterbook/final-edition.json) may be used for authoring. The installed runtime is frozen pending separate content migration: 16 chapters, 183 topics, 2337 source nodes, 58 tables and 6 diagrams; 404 learning objectives and 446 activities. Every topic is readable in full. The learner controls study depth and repetition. Legacy Goethe/FSP routes redirect to the current curriculum; old exam counts/readiness rules are historical. Do not restage or delete that corpus again.
 
 Use natural Turkish teacher prose for a Turkish-native German learner. Explain grammar before illustrative examples, preserve qualifications and alternatives, and avoid robotic templates or forced mini-tests. Keep audit/production details, slogans and redundant headings out of learner-facing prose.
 

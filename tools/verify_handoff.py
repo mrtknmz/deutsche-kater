@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the active R19 handoff with the project Node.js runtime."""
+"""Verify the frozen runtime package and Final Edition source manifest with the project Node.js runtime."""
 from pathlib import Path
 import subprocess
 

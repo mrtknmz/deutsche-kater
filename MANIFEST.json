@@ -1,6 +1,6 @@
 {
   "edition": "R19",
-  "scope": "Locked R19 source, bank and additive database migrations",
+  "scope": "Frozen runtime assets, migrations and corrected Final Edition input checksums",
   "files": {
     "content/r19/activities.authoring.json": {
       "bytes": 482308,
@@ -70,9 +70,9 @@
       "bytes": 18257,
       "sha256": "a6816ed543aceae00062eeb85c7149769a09390c3cebd48751611027bd65b5bb"
     },
-    "tools/masterbook/r19-editorial-lock.json": {
-      "bytes": 1253,
-      "sha256": "dfcd181babd5cc1972bc28c091408e6b7ac060c232505bb83f0f7b239a40f61e"
+    "tools/masterbook/final-edition.json": {
+      "bytes": 404,
+      "sha256": "bd2086deebdc3eb27b61f1805af7ebce9165d28777ffff2a5e4517a9acf406e9"
     },
     "content/r19/lesson-language-guide.json": {
       "bytes": 247009,

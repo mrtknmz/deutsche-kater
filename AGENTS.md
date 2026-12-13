@@ -4,11 +4,9 @@
 
 All planning, implementation, review, testing, debugging and deployment work stays in the current chat and uses its active model and reasoning effort. Do not spawn subagents or switch to a separate reviewer model. See [docs/MODEL_ROUTING_POLICY.md](docs/MODEL_ROUTING_POLICY.md).
 
-R19 is the new source for the entire education system, not a Resources-page attachment. Create learning objectives from R19; the legacy 310 count is not binding. Preserve all 16 chapters and 183 topics without treating topic count as objective count. Remove the old educational corpus and usage history at the verified clean cutover; preserve Auth identities and membership. Do not perform this deletion before the R19 replacement is ready and tested.
+Source decision, 2026-12-13: use only the corrected Final Edition Masterbook and Wortschatzbook in `~/Downloads` as defined in `tools/masterbook/final-edition.json`. Run `npm run sources:verify` locally. Do not commit the PDFs or fall back to older sources. Lesson rewriting and data replacement are deferred. Preserve installed content, Auth, membership and learner history.
 
-The implementation plan is `/Users/mert/Desktop/deutsch quell/output/masterbook-system-plan-2026-11-04/MASTERBOOK_SYSTEM_INTEGRATION_PLAN_2026-11-04.md`. Current work status is in `docs/R19_EXECUTION_STATUS.md`. The old v5.x source files and their counts are transition inputs, not the new curriculum specification.
-
-The user removed the quota-based check and stop rule. Continue from `/Users/mert/Desktop/deutsch quell/checkpoint.md`; save a handoff before compaction when needed. The user runs `/compact`. Do not run quota tracking or reset automations.
+The user removed the quota-based check and stop rule. Continue from the project checkpoint; save a handoff before compaction when needed. The user runs `/compact`. Do not run quota tracking or reset automations.
 
 Read before editing:
 1. `README_START_HERE.md`
@@ -31,7 +29,7 @@ python3 tools/verify_handoff.py
 It must report `HANDOFF VERIFY PASS`. The script validates package-relative references, JSON/PDF/XLSX readability, payload SHA-256 hashes and secret-scan invariants against `MANIFEST.json`. If it fails, treat the handoff as corrupted/incomplete and fix or report that before proceeding.
 
 ## Immutable product decisions
-- R19 is the sole target educational corpus. The legacy v5.x content is not a fallback source.
+- The corrected Final Edition pair is the sole authoring source. Existing R19 identifiers and fixtures describe the installed runtime only.
 - Private app only: `mert` and `kardelen`, plus the existing explicitly gated test-member exception; no public registration.
 - Shared curriculum, completely separate learner state under RLS.
 - Default daily target is 180 minutes, user-adjustable.

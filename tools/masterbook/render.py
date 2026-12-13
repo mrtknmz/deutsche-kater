@@ -11,13 +11,15 @@ from pathlib import Path
 from typing import Any
 
 import fitz
+from final_edition import BOOKS, DOWNLOADS
 
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_SOURCE = ROOT / "materials/masterbook/masterbook.pdf"
-EXPECTED_SHA256 = "530aaee71fff7dc26dac7bd5f90d0b5e6d42749d98c9b24018946d2388abeb6a"
-PNG_DIR = ROOT / "artifacts/masterbook/pages"
-RAW_DIR = ROOT / "content/masterbook/raw"
+BOOK = BOOKS["masterbook"]
+DEFAULT_SOURCE = DOWNLOADS / BOOK["file"]
+EXPECTED_SHA256 = BOOK["sha256"]
+PNG_DIR = ROOT / "artifacts/final-edition/masterbook/pages"
+RAW_DIR = ROOT / "artifacts/final-edition/masterbook/raw"
 
 
 def sha256(path: Path) -> str:
@@ -63,8 +65,8 @@ def main() -> int:
         print(f"STOP: source hash mismatch: {source_hash}", file=sys.stderr)
         return 2
     doc = fitz.open(args.source)
-    if len(doc) != 112:
-        print(f"STOP: expected 112 pages, got {len(doc)}", file=sys.stderr)
+    if len(doc) != BOOK["pages"]:
+        print(f"STOP: expected {BOOK['pages']} pages, got {len(doc)}", file=sys.stderr)
         return 2
     try:
         selected = parse_pages(args.pages, len(doc))
@@ -84,7 +86,7 @@ def main() -> int:
         raw_path = RAW_DIR / f"p{number:03d}.json"
         if raw_path.exists():
             raw = json.loads(raw_path.read_text(encoding="utf-8"))
-            raw["render"] = {"dpi": 110, "png_path": f"artifacts/masterbook/pages/p{number:03d}.png", "sha256": image_hash}
+            raw["render"] = {"dpi": 110, "png_path": f"artifacts/final-edition/masterbook/pages/p{number:03d}.png", "sha256": image_hash}
             atomic_json(raw_path, raw)
         else:
             failures.append(number)

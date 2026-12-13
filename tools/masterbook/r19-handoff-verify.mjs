@@ -13,6 +13,7 @@ assert.equal(
   (await readFile(join(root, "MANIFEST.sha256"), "utf8")).trim(),
   sha256(manifestFile) + "  MANIFEST.json",
 );
+assert.ok(manifest.files["tools/masterbook/final-edition.json"]);
 const source = [
   "activities.authoring.json",
   "assessment.authoring.json",
@@ -26,7 +27,7 @@ for (const name of source) assert.ok(manifest.files["content/r19/" + name]);
 for (const [name, expected] of Object.entries(manifest.files)) {
   assert.match(
     name,
-    /^(content\/r19\/[a-z0-9_.-]+\.json|supabase\/migrations\/\d{14}_r19_[a-z0-9_]+\.sql|tools\/masterbook\/r19-editorial-lock\.json)$/,
+    /^(content\/r19\/[a-z0-9_.-]+\.json|supabase\/migrations\/\d{14}_r19_[a-z0-9_]+\.sql|tools\/masterbook\/final-edition\.json)$/,
   );
   const path = resolve(root, name);
   assert.equal(await realpath(path), path);

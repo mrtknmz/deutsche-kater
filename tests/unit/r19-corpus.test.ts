@@ -1,15 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { readFile, mkdtemp, writeFile, rm } from "node:fs/promises";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
-// The importer is deliberately executable outside Next and never accesses a DB.
-import {
-  activeR19Source,
-  buildCorpus,
-  compileTopic,
-} from "../../tools/masterbook/r19-compiler.mjs";
+import { readFile } from "node:fs/promises";
+import { compileTopic, sha256 } from "../../tools/masterbook/markdown.mjs";
+import manifest from "../../MANIFEST.json";
 
-describe("R19 source preservation", () => {
+// Regression fixtures for the installed app. Never import editorial source files.
+const snapshot = () => readFile("content/r19/corpus.json", "utf8");
+describe("Installed reader compatibility", () => {
   it("preserves punctuation, line breaks, Unicode and escaped table separators", () => {
     const source =
       "Önce açıklama: nicht, kein; ı/İ/ß.\n\n| Başlık | Örnek |\n| --- | --- |\n| A \\| B | **für mich** |\n\n- **Ich bin hier.** — Buradayım.\n";
@@ -26,21 +22,24 @@ describe("R19 source preservation", () => {
     expect(table.tree.children[1].children[0].children[0].value).toBe("A | B");
   });
 
-  it("imports all source bodies and the six final rendered diagrams", async () => {
-    const { corpus, inventory } = await buildCorpus();
-    const source = JSON.parse(
-      await readFile(join(activeR19Source.sourceRoot, "book.json"), "utf8"),
-    );
+  it("round-trips every installed body and checks all six diagram anchors", async () => {
+    const corpus = JSON.parse(await snapshot());
+    let tables = 0;
+    for (const topic of corpus.topics) {
+      const rebuilt = compileTopic(topic.body_markdown, topic.id);
+      expect(sha256(topic.body_markdown)).toBe(topic.body_sha256);
+      expect(
+        rebuilt.nodes.map((n: { markdown: string }) => n.markdown),
+      ).toEqual(topic.nodes.map((n: { markdown: string }) => n.markdown));
+      tables += rebuilt.nodes.filter(
+        (node: { kind: string }) => node.kind === "table",
+      ).length;
+    }
     expect(corpus.chapters).toHaveLength(16);
     expect(corpus.topics).toHaveLength(183);
-    expect(inventory.source_round_trip_passed).toBe(183);
-    expect(inventory.logical_tables).toBe(58);
+    expect(tables).toBe(58);
     expect(corpus.diagrams).toHaveLength(6);
     for (const topic of corpus.topics) {
-      const block = source.blocks.find(
-        (b: { anchor: string }) => b.anchor === topic.anchor,
-      );
-      expect(topic.body_markdown).toBe(block.body);
       expect(
         topic.nodes
           .map(
@@ -48,7 +47,7 @@ describe("R19 source preservation", () => {
               n.leading + n.markdown,
           )
           .join("") + topic.trailing,
-      ).toBe(block.body);
+      ).toBe(topic.body_markdown);
     }
     const timeline = corpus.diagrams.find(
       (d: { kind: string }) => d.kind === "timeline",
@@ -67,31 +66,13 @@ describe("R19 source preservation", () => {
       expect(node.kind).toBe("paragraph");
       expect(node.markdown.length).toBeGreaterThan(20);
     }
-    expect(inventory.objective_count).toBeNull();
   });
-
-  it("refuses an altered rule even when the book still contains 183 topics", async () => {
-    const temporary = await mkdtemp(join(tmpdir(), "r19-invalid-source-"));
-    try {
-      const source = JSON.parse(
-        await readFile(join(activeR19Source.sourceRoot, "book.json"), "utf8"),
-      );
-      source.blocks[0].body += "\nEine unbestätigte Änderung.";
-      await writeFile(join(temporary, "book.json"), JSON.stringify(source));
-      const lock = JSON.parse(await readFile(activeR19Source.lockPath, "utf8"));
-      const lockPath = join(temporary, "source-lock.json");
-      await writeFile(
-        lockPath,
-        JSON.stringify({
-          ...lock,
-          files: { "book.json": lock.files["book.json"] },
-        }),
-      );
-      await expect(
-        buildCorpus({ sourceRoot: temporary, lockPath }),
-      ).rejects.toThrow("R19 source hash mismatch: book.json");
-    } finally {
-      await rm(temporary, { recursive: true, force: true });
-    }
+  it("detects an altered rule even if the number of topics stays the same", async () => {
+    const text = await snapshot();
+    const expected = manifest.files["content/r19/corpus.json"].sha256;
+    expect(sha256(text)).toBe(expected);
+    const corpus = JSON.parse(text);
+    corpus.topics[0].body_markdown += "Eine unbestätigte Änderung.";
+    expect(sha256(JSON.stringify(corpus, null, 2) + "\n")).not.toBe(expected);
   });
 });

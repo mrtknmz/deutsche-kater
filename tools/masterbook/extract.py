@@ -14,13 +14,15 @@ from pathlib import Path
 from typing import Any
 
 import fitz
+from final_edition import BOOKS, DOWNLOADS
 
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_SOURCE = ROOT / "materials/masterbook/masterbook.pdf"
-EXPECTED_SHA256 = "530aaee71fff7dc26dac7bd5f90d0b5e6d42749d98c9b24018946d2388abeb6a"
-RAW_DIR = ROOT / "content/masterbook/raw"
-OVERRIDES_PATH = ROOT / "content/masterbook/reading_order_overrides.json"
+BOOK = BOOKS["masterbook"]
+DEFAULT_SOURCE = DOWNLOADS / BOOK["file"]
+EXPECTED_SHA256 = BOOK["sha256"]
+RAW_DIR = ROOT / "artifacts/final-edition/masterbook/raw"
+OVERRIDES_PATH = ROOT / "artifacts/final-edition/masterbook/reading_order_overrides.json"
 CHROME_HEADER = "DEUTSCH WIEDERHOLUNG MASTERBOOK"
 
 
@@ -564,7 +566,7 @@ def extract_page(page: fitz.Page, page_number: int, doc_pages: int, source_hash:
         "page_size_pt": [round(page.rect.width, 2), round(page.rect.height, 2)],
         "visual_verified": False,
         "visual_verification": None,
-        "render": {"dpi": 110, "png_path": f"artifacts/masterbook/pages/p{page_number:03d}.png", "sha256": None},
+        "render": {"dpi": 110, "png_path": f"artifacts/final-edition/masterbook/pages/p{page_number:03d}.png", "sha256": None},
         "reading_order_override": page_override.get("reading_order") or None,
         "structural_corrections": page_override.get("structural_corrections", []),
         "layout_regions": {"tables": [table["bbox"] for table in tables], "drawn_boxes": boxes},
@@ -626,8 +628,8 @@ def main() -> int:
     if not args.pages:
         parser.error("--pages is required")
     doc = fitz.open(args.source)
-    if len(doc) != 112:
-        print(f"STOP: expected 112 pages, got {len(doc)}", file=sys.stderr)
+    if len(doc) != BOOK["pages"]:
+        print(f"STOP: expected {BOOK['pages']} pages, got {len(doc)}", file=sys.stderr)
         return 2
     try:
         selected = parse_pages(args.pages, len(doc))

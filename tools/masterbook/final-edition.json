@@ -1,0 +1,12 @@
+{
+  "masterbook": {
+    "file": "Deutsch Wiederholung Masterbook Final Edition - Düzeltilmiş.pdf",
+    "pages": 219,
+    "sha256": "049bbf500362b938c24a35699bbea9e66395a445ce01ff6d32cad0a1d251b3c7"
+  },
+  "wortschatzbook": {
+    "file": "Deutsch Wortschatzbook Final Edition - Düzeltilmiş.pdf",
+    "pages": 151,
+    "sha256": "850ae3274dba6aeaa9e39643a73e0a0857a8bbcd24e0b7d7ad1535cdc76cbfdb"
+  }
+}
