@@ -179,14 +179,24 @@ describe("R19 practice HTTP boundaries", () => {
       db: {
         rpc: m.rpc,
         from: (table: string) =>
-          table === "exercise_attempts"
-            ? memberAttempt()
-            : {
-                select: async () => ({
-                  data: [{ code: "VERB_POSITION" }],
-                  error: null,
-                }),
-              },
+          table === "subscriptions"
+            ? {
+                select() {
+                  return this;
+                },
+                eq() {
+                  return this;
+                },
+                maybeSingle: async () => ({ data: null, error: null }),
+              }
+            : table === "exercise_attempts"
+              ? memberAttempt()
+              : {
+                  select: async () => ({
+                    data: [{ code: "VERB_POSITION" }],
+                    error: null,
+                  }),
+                },
       },
     });
     m.admin.mockReturnValue({ rpc: m.adminRpc, from: () => builder });
@@ -487,5 +497,26 @@ describe("R19 practice HTTP boundaries", () => {
     });
     expect(m.updates.at(-1)).toEqual({ grading_status: "failed" });
     expect(m.generate).not.toHaveBeenCalled();
+  });
+
+  it("saves a free written exercise but refuses paid AI feedback and retries", async () => {
+    vi.stubEnv("PREMIUM_ENFORCED", "true");
+    try {
+      const response = await open(request(written));
+      expect(response.status).toBe(402);
+      expect(await response.json()).toMatchObject({
+        saved: true,
+        attemptId: 7,
+        code: "PREMIUM_REQUIRED",
+      });
+      m.retryRow = savedWritten;
+      expect((await open(request({ retryAttemptId: 7 }))).status).toBe(402);
+      expect(m.rpc).toHaveBeenCalledTimes(1);
+      expect(m.after).not.toHaveBeenCalled();
+      expect(m.admin).not.toHaveBeenCalled();
+      expect(m.generate).not.toHaveBeenCalled();
+    } finally {
+      vi.unstubAllEnvs();
+    }
   });
 });

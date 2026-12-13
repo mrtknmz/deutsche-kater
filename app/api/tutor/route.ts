@@ -1,3 +1,5 @@
+import { requirePremium } from "@/lib/billing/access";
+import { reserveQuestion } from "@/lib/billing/trial";
 import { z } from "zod";
 import { getMember } from "@/lib/auth/member";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -46,7 +48,8 @@ const metadata = z
 export async function POST(request: Request) {
   try {
     verifyOrigin(request);
-    const { userId } = await getMember();
+    const member = await getMember();
+    const { userId } = member;
     const input = await parseBody(request, tutorSchema);
     if (input.mode !== "chat")
       throw new ApiError(
@@ -67,6 +70,7 @@ export async function POST(request: Request) {
         "PATIENT_IDENTIFIER",
         "Kişisel hasta bilgisi yerine anonim bir örnek kullanabilirsin.",
       );
+    await requirePremium(member, () => reserveQuestion(userId, input));
     const prepared = await r19TutorContext({
       message: input.message,
       topicCode: input.topicCode,

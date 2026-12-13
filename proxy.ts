@@ -1,3 +1,4 @@
+import { enforced, requirePremium } from "@/lib/billing/access";
 import { createServerClient } from "@supabase/ssr";
 import { type NextRequest, NextResponse } from "next/server";
 import { publicSupabaseConfig } from "@/lib/supabase/env";
@@ -15,6 +16,9 @@ function copyAuthCookies(from: NextResponse, to: NextResponse) {
 }
 
 export async function proxy(request: NextRequest) {
+  const path = request.nextUrl.pathname;
+  if (path === "/api/billing/webhook") return NextResponse.next();
+  const checkout = path === "/premium" && enforced();
   const nonce = btoa(crypto.randomUUID());
   const config = publicSupabaseConfig();
   const supabaseOrigin = config ? new URL(config.url).origin : "";
@@ -23,9 +27,10 @@ export async function proxy(request: NextRequest) {
     "default-src 'self'",
     `script-src 'self' 'nonce-${nonce}' 'strict-dynamic' ${process.env.NODE_ENV === "development" ? "'unsafe-eval'" : ""}`,
     "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' data: blob:",
+    `img-src 'self' data: blob:${checkout ? " https://*.paddle.com" : ""}`,
+    `frame-src 'self'${checkout ? " https://*.paddle.com" : ""}`,
     "font-src 'self'",
-    `connect-src 'self' ${supabaseOrigin}`,
+    `connect-src 'self' ${supabaseOrigin}${checkout ? " https://*.paddle.com" : ""}`,
     `media-src 'self' blob: ${supabaseOrigin}${recordingOrigin ? ` ${recordingOrigin}` : ""}`,
     "worker-src 'self'",
     "object-src 'none'",
@@ -84,6 +89,21 @@ export async function proxy(request: NextRequest) {
         );
       else
         response = copyAuthCookies(response, NextResponse.redirect(loginUrl()));
+    } else if (
+      data?.claims?.sub &&
+      enforced() &&
+      /^\/(goethe|fsp|voice|voice-practice)(?:\/|$)/.test(path)
+    ) {
+      try {
+        await requirePremium({ db: supabase, userId: data.claims.sub });
+      } catch {
+        response = copyAuthCookies(
+          response,
+          NextResponse.redirect(
+            new URL("/premium", publicRequestOrigin(request)),
+          ),
+        );
+      }
     }
   } else if (!isPublic) {
     response = request.nextUrl.pathname.startsWith("/api/")

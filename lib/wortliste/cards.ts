@@ -1,3 +1,4 @@
+import { requirePremium } from "@/lib/billing/access";
 import "server-only";
 import { getMember } from "@/lib/auth/member";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -71,7 +72,7 @@ export async function prepareVocabularyCard(
   hash: string,
   signal?: AbortSignal,
 ) {
-  await getMember();
+  const member = await getMember();
   if (hash !== vocabularyHash)
     throw new ApiError(
       409,
@@ -83,6 +84,7 @@ export async function prepareVocabularyCard(
     throw new ApiError(404, "WORD_NOT_FOUND", "Bu kelime bulunamadı.");
   const cached = await readVocabularyCard(id);
   if (cached) return cached;
+  await requirePremium(member);
   await rateLimit("tutor");
   async function generate(
     selected: LexicalEntry,

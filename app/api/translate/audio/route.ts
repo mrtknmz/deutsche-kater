@@ -1,3 +1,4 @@
+import { requirePremium } from "@/lib/billing/access";
 import { z } from "zod";
 import { getMember } from "@/lib/auth/member";
 import { rateLimit } from "@/lib/db/actions";
@@ -32,7 +33,9 @@ const input = z
 export async function POST(request: Request) {
   try {
     verifyOrigin(request);
-    const { db } = await getMember();
+    const member = await getMember();
+    await requirePremium(member);
+    const { db } = member;
     const { text, language } = await parseBody(request, input);
     if (patientIdentifierSignals(text).length)
       throw new ApiError(

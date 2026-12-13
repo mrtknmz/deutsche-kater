@@ -1,3 +1,4 @@
+import { requirePremium } from "@/lib/billing/access";
 import { z } from "zod";
 import { getMember } from "@/lib/auth/member";
 import { rateLimit } from "@/lib/db/actions";
@@ -133,13 +134,11 @@ export async function POST(request: Request) {
         "PATIENT_IDENTIFIER",
         "Kişisel hasta bilgisi yerine anonim bir örnek kullanabilirsin.",
       );
-    await rateLimit(
+    const needsAI =
       (body.action === "prepare" && !body.manual) ||
-        (body.action === "review" && body.mode === "usage")
-        ? "tutor"
-        : "submit",
-      member.db,
-    );
+      (body.action === "review" && body.mode === "usage");
+    if (needsAI) await requirePremium(member);
+    await rateLimit(needsAI ? "tutor" : "submit", member.db);
     if (body.action === "prepare")
       return apiJson(
         await prepareWord(

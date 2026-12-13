@@ -213,4 +213,34 @@ describe("R19 tutor HTTP integration", () => {
     expect(output.some((e) => e.type === "text")).toBe(false);
     expect(output.at(-1).type).toBe("error");
   });
+
+  it("rejects an exhausted tutor trial before starting a turn or provider call", async () => {
+    vi.stubEnv("PREMIUM_ENFORCED", "true");
+    try {
+      const query = {
+        select: () => query,
+        eq: () => query,
+        maybeSingle: async () => ({ data: null, error: null }),
+      };
+      mocks.member.mockResolvedValue({
+        userId: "owner",
+        db: { from: () => query },
+      });
+      mocks.rpc.mockResolvedValue({ data: false, error: null });
+      const response = await POST(request(input));
+      expect(response.status).toBe(402);
+      expect(mocks.rpc).toHaveBeenCalledExactlyOnceWith(
+        "reserve_tutor_question",
+        {
+          p_user_id: "owner",
+          p_request_id: input.requestId,
+          p_question_hash: expect.stringMatching(/^[a-f0-9]{64}$/),
+        },
+      );
+      expect(mocks.context).not.toHaveBeenCalled();
+      expect(mocks.generate).not.toHaveBeenCalled();
+    } finally {
+      vi.unstubAllEnvs();
+    }
+  });
 });

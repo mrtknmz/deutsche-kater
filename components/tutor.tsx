@@ -74,6 +74,7 @@ export function Tutor({
   const [busy, setBusy] = useState(false);
   const [preparingLabel, setPreparingLabel] = useState("Yanıt hazırlanıyor…");
   const [error, setError] = useState("");
+  const [premiumRequired, setPremiumRequired] = useState(false);
   const [stale, setStale] = useState(false);
   const [threadId, setThreadId] = useState(initialConversation?.threadId);
   const currentDraftKey = tutorDraftKey(draftScope, threadId, topic);
@@ -287,6 +288,7 @@ export function Tutor({
       });
       if (!response.ok) {
         const failure = await response.json();
+        setPremiumRequired(response.status === 402);
         if (failure.code === "MATERIAL_CHANGED") setStale(true);
         throw new Error(
           typeof failure.error === "string"
@@ -604,6 +606,12 @@ export function Tutor({
           {error && (
             <p className="alert danger feedback" role="alert">
               {error}
+              {premiumRequired && (
+                <a className="text-link" href="/premium">
+                  {" "}
+                  Planları incele →
+                </a>
+              )}
               {stale && (
                 <>
                   {" "}

@@ -1,3 +1,4 @@
+import { requirePremium } from "@/lib/billing/access";
 import { z } from "zod";
 import { getMember } from "@/lib/auth/member";
 import { rateLimit } from "@/lib/db/actions";
@@ -38,7 +39,7 @@ export async function GET(request: Request) {
 export async function POST(request: Request) {
   try {
     verifyOrigin(request);
-    await getMember();
+    await requirePremium(await getMember());
     const body = await parseBody(request, input);
     if (body.editionId !== R19_EDITION_ID)
       throw new ApiError(

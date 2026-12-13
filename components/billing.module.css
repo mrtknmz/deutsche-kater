@@ -1,0 +1,72 @@
+.page {
+  max-width: 780px;
+  margin-inline: auto;
+}
+.plans {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-block: 24px;
+}
+.plan {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 12px;
+  border-top: 3px solid var(--accent);
+}
+.plan strong {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  letter-spacing: -0.035em;
+}
+.plan h2,
+.plan p,
+.account h2,
+.account p {
+  margin: 0;
+}
+.comparison {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin-block: 18px;
+  font-size: 0.95rem;
+}
+.comparison th,
+.comparison td {
+  padding: 14px 6px;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.comparison th:first-child {
+  text-align: left;
+  width: 44%;
+}
+.comparison tbody th {
+  font-weight: 500;
+}
+.comparison tr > :last-child {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+.account {
+  margin-top: 20px;
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+}
+@media (max-width: 560px) {
+  .plans {
+    grid-template-columns: 1fr;
+  }
+  .comparison {
+    font-size: 0.85rem;
+  }
+  .comparison th:first-child {
+    width: 37%;
+  }
+  .comparison th,
+  .comparison td {
+    padding: 12px 3px;
+  }
+}

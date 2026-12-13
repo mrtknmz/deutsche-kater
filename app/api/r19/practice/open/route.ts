@@ -1,3 +1,4 @@
+import { requirePremium } from "@/lib/billing/access";
 import { after } from "next/server";
 import { z } from "zod";
 import { getMember } from "@/lib/auth/member";
@@ -133,6 +134,17 @@ export async function GET(request: Request) {
       .parse(new URL(request.url).searchParams.get("attemptId"));
     const saved = await loadStatus(db, userId, id);
     if (saved.state_applied_at) return apiJson(ready(saved));
+    try {
+      await requirePremium({ db, userId });
+    } catch (error) {
+      if (error instanceof ApiError && error.status === 402)
+        return apiJson({
+          ...waiting(id, true),
+          message:
+            "Yanıtın kaydedildi. Öğretmen yorumu Premium üyelikle açılır.",
+        });
+      throw error;
+    }
     const retryable =
       saved.grading_status === "failed" ||
       expired(saved) ||
@@ -264,6 +276,24 @@ export async function POST(request: Request) {
     if (saved.grading_status === "grading" && !expired(saved, now))
       return apiJson(waiting(savedId), 202);
 
+    // Writing and saving are free. Gate only the AI feedback worker.
+    try {
+      await requirePremium({ db, userId });
+    } catch (error) {
+      if (error instanceof ApiError && error.status === 402) {
+        return apiJson(
+          {
+            ...waiting(savedId, true),
+            code: error.code,
+            error: error.message,
+            message:
+              "Yanıtın kaydedildi. Öğretmen yorumu Premium üyelikle açılır.",
+          },
+          402,
+        );
+      }
+      throw error;
+    }
     admin = createAdminClient();
     if (saved.grading_status === "grading") {
       const stale = admin

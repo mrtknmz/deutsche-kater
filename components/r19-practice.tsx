@@ -160,7 +160,13 @@ function Activity({
               },
             );
             const data = await response.json();
-            if (!response.ok) {
+            // A free written submission can be saved even when AI feedback is locked.
+            const savedWithoutFeedback =
+              !closed &&
+              response.status === 402 &&
+              data.code === "PREMIUM_REQUIRED" &&
+              data.saved === true;
+            if (!response.ok && !savedWithoutFeedback) {
               if (data.code === "MATERIAL_CHANGED") setStale(true);
               throw new Error(
                 typeof data.error === "string"

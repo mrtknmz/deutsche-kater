@@ -1,4 +1,6 @@
 import "server-only";
+import { getMember } from "@/lib/auth/member";
+import { enforced, requirePremium } from "@/lib/billing/access";
 import { createHash } from "node:crypto";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { ApiError } from "@/lib/validation/http";
@@ -96,6 +98,8 @@ export async function issueAudioPlayback(
   const cached = await storage.download(path);
   let byteLength = cached.data?.size ?? 0;
   if (!byteLength) {
+    // Existing recordings remain free, including offline lesson playback.
+    if (enforced()) await requirePremium(await getMember());
     await onSynthesis?.();
     let bytes: Buffer;
     try {

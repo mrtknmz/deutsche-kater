@@ -1,5 +1,5 @@
 const validPage =
-  /^(?:\/|\/(?:today|curriculum|practice|tutor|errors|notes|words|wortliste|study|search|compare|offline|progress|settings)|\/learn\/R19-T-\d{3}|\/masterbook\/r19-c\d{2}|\/errors\/[1-9]\d{0,15})$/u;
+  /^(?:\/|\/(?:today|curriculum|practice|tutor|errors|notes|words|wortliste|study|search|compare|offline|progress|settings|premium)|\/learn\/R19-T-\d{3}|\/masterbook\/r19-c\d{2}|\/errors\/[1-9]\d{0,15})$/u;
 const internalOrigin = "https://deutscher-kater.invalid";
 
 /** Return only an app page; exclude actions, auth routes and cross-origin URLs. */
