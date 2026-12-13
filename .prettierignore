@@ -1,0 +1,8 @@
+node_modules
+.next
+.vercel
+database
+materials
+artifacts
+package-lock.json
+MANIFEST.json

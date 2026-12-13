@@ -1,0 +1,17 @@
+{
+  "edition": "R19",
+  "pdf_relative_path": "../pdf/Deutsch_Wiederholung_Masterbook_Digital_R19_2026-10-23.pdf",
+  "files": {
+    "book.json": "6f4c7459bec48f86bb2ea6647046d9dafe6945e242049565ca92aeaee00bfb83",
+    "architecture_build.json": "01944de0a38ead8435182911c6effb2686e2e1587dc8ccb3256d061f0a536c7e",
+    "heading_pages.json": "7622dc42d5bc1acea92e336314ea052b2489bd7e41388ffe151f21c80afa15bf",
+    "diagram_positions.json": "e692801c7056762a09ce7a22d127c482b39fe347515af31a93c3768ea68bff4b",
+    "build_r19.py": "c3aed9189d21da20f4ae3a4dca206cc35f8308c72a83a5162e32af84b7ab09d2",
+    "drawn_paragraphs.json": "89977605faa3689833f05255079ae7092b749fa313a757a0ee0d00f44940b28e",
+    "logical_structure.json": "5bd14300452d93661fb8ebbecc412791efa92605761a9ac27623ec4bfc5d5447",
+    "table_cells.json": "71ef525eee803b02d1c81493120b4f5c16f1b89a3a0e599df5e05f6bf14942af",
+    "verification_report.json": "bae4d92faf1a3cebb04f423133d4b22361b34f12839910eddbcb7c7c60f9b6ea",
+    "final_delivery_receipt.json": "6a388cd69ca2eba2d7baa3a28d39be22955ee265e42f0b2d9350bf8d2e86e836",
+    "pdf": "563b0a6015f545c2a26f05599903f93da7878461f29a92e2584d1d937bb5f0e3"
+  }
+}

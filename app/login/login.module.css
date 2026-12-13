@@ -1,0 +1,69 @@
+.page {
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, 0.84fr);
+  background: var(--bg);
+}
+.art {
+  min-width: 0;
+  background: #000 url("/login-yanki.svg") center / 100% 100% no-repeat;
+}
+.entry {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: clamp(26px, 5vh, 62px) clamp(19px, 5vw, 72px);
+}
+.form {
+  width: min(100%, 340px);
+  min-width: 0;
+}
+.brand {
+  --logo-slot: clamp(101px, 10vw, 132px);
+  --logo-size: calc(var(--logo-slot) * 1.2);
+  position: relative;
+  block-size: var(--logo-slot);
+  margin: 0 0 clamp(22px, 3.8vh, 41px);
+}
+.brand img {
+  display: block;
+  position: absolute;
+  inset-block-end: 0;
+  /* 1 − 1/φ: the logo center sits on the form's left golden section. */
+  inset-inline-start: calc(38.1966% - var(--logo-size) / 2);
+  width: var(--logo-size);
+  height: auto;
+}
+.brand .darkMark,
+:global(.dark) .brand .lightMark {
+  display: none;
+}
+:global(.dark) .brand .darkMark {
+  display: block;
+}
+.form :global(.login-form input) {
+  min-height: 47px;
+  border-width: 0 0 1px;
+  border-radius: 0;
+  padding-inline: 0;
+  background: transparent;
+}
+.form :global(.login-form .button) {
+  width: max-content;
+  justify-self: start;
+  min-height: 44px;
+  gap: 6px;
+  padding: 6px 11px;
+}
+@media (max-width: 730px) {
+  .page {
+    grid-template-columns: clamp(60px, 21vw, 170px) minmax(0, 1fr);
+  }
+  .art {
+    background-size: max(100%, 198px) 100%;
+    background-position: 44% center;
+  }
+  .entry {
+    padding-inline: clamp(17px, 4.9vw, 33px);
+  }
+}

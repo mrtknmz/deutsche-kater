@@ -1,0 +1,23 @@
+# Secrets / local env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Dependencies/build
+node_modules/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+
+# Local tooling / OS
+.DS_Store
+.vercel/
+
+# Local DB/test output
+artifacts/db-test-results/*.log
+artifacts/**/*.secret.*
+.vercel
+.env*

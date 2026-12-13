@@ -1,0 +1,90 @@
+{
+  "edition": "R19",
+  "scope": "Locked R19 source, bank and additive database migrations",
+  "files": {
+    "content/r19/activities.authoring.json": {
+      "bytes": 482308,
+      "sha256": "29d26f36583d4f92856a7f35b0f67e74d8b7b710cbb77ceb06c1c9afd29fecb0"
+    },
+    "content/r19/assessment.authoring.json": {
+      "bytes": 38631,
+      "sha256": "5f35f01e1b237f4ce9debb28ce0d96384a0fb51436a43f8c37c98f6f5b2c9403"
+    },
+    "content/r19/corpus.json": {
+      "bytes": 5908378,
+      "sha256": "1056b5175ac1e32c9b78012252e8f3babfa742906372151dbb129108f36089e7"
+    },
+    "content/r19/objectives.authoring.json": {
+      "bytes": 562786,
+      "sha256": "5e34e4fa9f36c261c5c3978f90b4dd530931ba4683ce601ca2049dee04d7809d"
+    },
+    "content/r19/r19_learning_objectives.json": {
+      "bytes": 2946666,
+      "sha256": "5604636a2f95c3de0a20adc6e03405559dffc19088453cae6e79e7bb942ff18e"
+    },
+    "content/r19/release.json": {
+      "bytes": 883,
+      "sha256": "fb13a3261b1e4b7c9208eb7ceb7ad579b2891c3e25deeb336208358d878c1c47"
+    },
+    "supabase/migrations/20261104175703_r19_materials.sql": {
+      "bytes": 20492,
+      "sha256": "be3311c4a08acd1a3f26dd4d081f21240f232ed5b795a572ef5e69e0c550570c"
+    },
+    "supabase/migrations/20261104182150_r19_active_source_scope.sql": {
+      "bytes": 2820,
+      "sha256": "48059bfd9826f005e3cfe1ea54b4131b36384658524f495238917d2590752ff6"
+    },
+    "supabase/migrations/20261104182641_r19_practice_runtime.sql": {
+      "bytes": 42903,
+      "sha256": "513f14fdab4eac3a8ce948f1495151c50c1e7cc3cbc88039ab5b05502dc61ee8"
+    },
+    "supabase/migrations/20261104192916_r19_tutor_source_ledger.sql": {
+      "bytes": 8548,
+      "sha256": "f22f9d04e2f4e5e0259992530c6c39a0386d6653ca830646fa6408cf4f56a9a2"
+    },
+    "supabase/migrations/20261104232236_r19_plan_preference_refresh.sql": {
+      "bytes": 4043,
+      "sha256": "0f00757118508fe9ecccaa86eaaffbb405e440c59eb8d500cb987bebc262fc14"
+    },
+    "supabase/migrations/20261105115854_r19_gemini_live_audio.sql": {
+      "bytes": 281,
+      "sha256": "3255b7ad0e7cb9104376715538b5aac8e667ab40a94138f507a7248ccf34fbf6"
+    },
+    "supabase/migrations/20261105183700_r19_batched_reader.sql": {
+      "bytes": 3631,
+      "sha256": "f1b4571701636d14dfb442dec10a763069ad2ee2d9a2674a6441c715735d5ee7"
+    },
+    "supabase/migrations/20261107161017_r19_unified_personal_search.sql": {
+      "bytes": 4445,
+      "sha256": "8842db435f91e59e897ac0e0146bebb7f3fb7bc0cc0dcd4b2fd5eceae58f9b03"
+    },
+    "supabase/migrations/20261107212803_r19_activity_history_versions.sql": {
+      "bytes": 4956,
+      "sha256": "3cdc3eeb714803c521af380e5a8e93d18f675b0b1170475d6331bb4054344e2c"
+    },
+    "supabase/migrations/20261107220708_r19_activity_history_edition_index.sql": {
+      "bytes": 164,
+      "sha256": "fb03410fed7443d873b660158158511fb362e7cef8c70371d786233c2d397970"
+    },
+    "content/r19/german-index.json": {
+      "bytes": 18257,
+      "sha256": "a6816ed543aceae00062eeb85c7149769a09390c3cebd48751611027bd65b5bb"
+    },
+    "tools/masterbook/r19-editorial-lock.json": {
+      "bytes": 1253,
+      "sha256": "dfcd181babd5cc1972bc28c091408e6b7ac060c232505bb83f0f7b239a40f61e"
+    },
+    "content/r19/lesson-language-guide.json": {
+      "bytes": 247009,
+      "sha256": "3b3d45b62cd652ee3f1e9a6cc385d9d3ac4059b8e32b6fddef88063dea75a8db"
+    },
+    "content/r19/cutover-compatibility.json": {
+      "bytes": 9050,
+      "sha256": "b14b23c8f92d374a3c9fc246b73c25fcdb0c84605a03b678115b4e66d721ce36"
+    },
+    "content/r19/audio-timelines.json": {
+      "bytes": 121870,
+      "sha256": "752a0eda8b307c7c46d17abd6a9607e46f7f59a43540ba0cd502abdae5f00ce9"
+    }
+  }
+}

@@ -1,0 +1,4277 @@
+[
+  {
+    "topicCode": "R19-T-001",
+    "planId": "947243b9fd80a72baf57cf7cd846ce6919f3d34e2b96410240591686a38e74b0",
+    "assetId": "bc38172aebfac484a2c20413da0056448047dee37bdc81bcaa345e2fe0ef5003",
+    "guideSha256": "a67254588956983d7437712c92a4fb0b6bd6bf295581a367d4d96377b17aec8e",
+    "mp3Sha256": "e19462e379b6efcfc765a81f33ef7a1eae4146166de1a7ce62365de41677c838",
+    "mp3Bytes": 1942604,
+    "seconds": 194.19774999999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 32.38708333333334,
+        "label": "Ana cümlede çekimli fiilin yeri: V2",
+        "anchors": [
+          "r19-t001-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 32.577083333333334,
+        "end": 76.449,
+        "label": "Ana cümlede çekimli fiilin yeri: V2",
+        "anchors": [
+          "r19-t001-n002",
+          "r19-t001-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 76.639,
+        "end": 118.09845833333333,
+        "label": "Ana cümlede çekimli fiilin yeri: V2",
+        "anchors": [
+          "r19-t001-n004",
+          "cumle-yapisi-ve-sozcuk-s-ana-cumlede-cekimli-fiilin-yeri-v2"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 118.28845833333332,
+        "end": 162.74041666666665,
+        "label": "Ana cümlede çekimli fiilin yeri: V2",
+        "anchors": [
+          "cumle-yapisi-ve-sozcuk-s-ana-cumlede-cekimli-fiilin-yeri-v2",
+          "r19-t001-n005",
+          "r19-t001-n006"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 162.93041666666664,
+        "end": 194.19774999999998,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t001-n007",
+          "r19-t001-n008"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-003",
+    "planId": "e40f1bf4cd6771d1118c2fa3604f89e4aafcfd308cd6c1630395b775b98af7ef",
+    "assetId": "1d3078f543eed3dc19801aa89482f9cafff30077c71849eb394847807c3bf1e6",
+    "guideSha256": "713a78176443b85082785e9921df555782f1b6c54f692f85179e9d47a77bf9f6",
+    "mp3Sha256": "ca84ae5aaff99f885241a6f3f72abce179a16286e7129c39d849f4d7ab0e13be",
+    "mp3Bytes": 1957964,
+    "seconds": 195.73537499999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 53.98925,
+        "label": "nicht’in yeri ve olumsuzladığı bölüm; kein bağlantısı",
+        "anchors": [
+          "r19-t003-n001",
+          "r19-t003-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 54.179249999999996,
+        "end": 100.90954166666666,
+        "label": "nicht’in yeri ve olumsuzladığı bölüm; kein bağlantısı",
+        "anchors": [
+          "r19-t003-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 101.09954166666665,
+        "end": 110.37229166666665,
+        "label": "nicht’in yeri ve olumsuzladığı bölüm; kein bağlantısı",
+        "anchors": [
+          "r19-t003-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 110.56229166666665,
+        "end": 155.29391666666666,
+        "label": "nicht’in yeri ve olumsuzladığı bölüm; kein bağlantısı",
+        "anchors": [
+          "r19-t003-n004"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 155.48391666666666,
+        "end": 195.73537499999998,
+        "label": "nicht’in yeri ve olumsuzladığı bölüm; kein bağlantısı",
+        "anchors": [
+          "r19-t003-n004",
+          "r19-t003-n005",
+          "r19-t003-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-004",
+    "planId": "8172006332c31a3f2e2fe72fb3e515e5479f5b0c0c72874c0e4d52f166b811a7",
+    "assetId": "657382d3911a9f18137dead6fae2346ad0e822f648719a85c4112d773c35bff7",
+    "mp3Sha256": "476bf2bdd02c9bcd733d6ffd87c8235238927293e2c4c08302c0e8676ee8a1e2",
+    "mp3Bytes": 1980524,
+    "seconds": 197.99499999999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 37.38141666666667,
+        "label": "Olumsuzluk ve Akkusativ nesneler",
+        "anchors": [
+          "r19-t004-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 37.571416666666664,
+        "end": 57.487458333333336,
+        "label": "Olumsuzluk ve Akkusativ nesneler",
+        "anchors": [
+          "r19-t004-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 57.677458333333334,
+        "end": 107.92545833333332,
+        "label": "Olumsuzluk ve Akkusativ nesneler",
+        "anchors": [
+          "r19-t004-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 108.11545833333332,
+        "end": 142.48499999999999,
+        "label": "Olumsuzluk ve Akkusativ nesneler",
+        "anchors": [
+          "r19-t004-n004"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 142.67499999999998,
+        "end": 197.99499999999998,
+        "label": "Olumsuzluk ve Akkusativ nesneler",
+        "anchors": [
+          "r19-t004-n005",
+          "r19-t004-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-005",
+    "planId": "4ca34d0ff77e8c23833081413ea4a646eb6f787f399559280332a30f6bcc13b3",
+    "assetId": "06ae1a8966e2d96e43e0022a1666beb6d32da1584c2c99b759a373904c6b4841",
+    "guideSha256": "a257b4b90f7efe20fd9972d278d6caf20445d2144fd001a59c5fc8c0a304b3c0",
+    "mp3Sha256": "0b25eef5db9af14c22982def2143b66657b52e4bf0d870cad1f7f0651cb172ec",
+    "mp3Bytes": 1046444,
+    "seconds": 104.58666666666666,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 36.738375,
+        "label": "Ana ve yan cümlede fiilin yeri",
+        "anchors": [
+          "r19-t005-n001",
+          "r19-t005-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 36.928374999999996,
+        "end": 84.27579166666666,
+        "label": "Ana ve yan cümlede fiilin yeri",
+        "anchors": [
+          "r19-t005-n003",
+          "r19-t005-n004",
+          "r19-t005-n005"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 84.46579166666666,
+        "end": 104.58666666666666,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t005-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-006",
+    "planId": "a6480423f885b34c4ff618313bd2ef0ad9a58dda17de22101ff4fe011b95b257",
+    "assetId": "e9b50ca53c340a2546ce7b93ff6ebcee9453145e0ac83ad36b3d826d75543965",
+    "guideSha256": "889360a406f0ab3ccb1424c7490fcd9c50948066046ac36fb4047f322f790d6c",
+    "mp3Sha256": "ec2b325db26f487e044a95bc2842b17d0439834a9595f05b47dcb97c4cdd897d",
+    "mp3Bytes": 1284524,
+    "seconds": 128.39716666666666,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 28.656541666666666,
+        "label": "Cümle dizilişi: V2, Vorfeld, olumsuzluk ve fiil kümeleri",
+        "anchors": [
+          "r19-t006-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 28.846541666666667,
+        "end": 58.01541666666667,
+        "label": "Cümle dizilişi: V2, Vorfeld, olumsuzluk ve fiil kümeleri",
+        "anchors": [
+          "r19-t006-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 58.205416666666665,
+        "end": 103.77629166666667,
+        "label": "Cümle dizilişi: V2, Vorfeld, olumsuzluk ve fiil kümeleri",
+        "anchors": [
+          "r19-t006-n003",
+          "r19-t006-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 103.96629166666666,
+        "end": 128.39716666666666,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t006-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-007",
+    "planId": "1fb02ea80c7916783adc9d7c66a91b2f6819d41c57b2519bd3b822d7b733d8c3",
+    "assetId": "12a7d4b728bd80a27e71f269e5cf6915e1ac37ae5e2312bcb672c4c7d7a9c2f6",
+    "guideSha256": "25d50c74635961e930a429edd26ec7057e9fd7ac285148ce4ce23f74c46c0c44",
+    "mp3Sha256": "839ea49530ff35df972de2fcaf2921f0b20bc08a1d4e890c99104b8f23c3b622",
+    "mp3Bytes": 1655564,
+    "seconds": 165.48820833333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 35.371208333333335,
+        "label": "İsim cinsiyeti, sayı ve bileşik isimlerde artikel",
+        "anchors": [
+          "r19-t007-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 35.56120833333333,
+        "end": 72.51316666666666,
+        "label": "İsim cinsiyeti, sayı ve bileşik isimlerde artikel",
+        "anchors": [
+          "r19-t007-n002",
+          "r19-t007-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 72.70316666666666,
+        "end": 99.1685,
+        "label": "İsim cinsiyeti, sayı ve bileşik isimlerde artikel",
+        "anchors": [
+          "r19-t007-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 99.35849999999999,
+        "end": 129.04920833333333,
+        "label": "İsim cinsiyeti, sayı ve bileşik isimlerde artikel",
+        "anchors": [
+          "r19-t007-n005",
+          "r19-t007-n006"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 129.23920833333332,
+        "end": 165.48820833333332,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t007-n007"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-008",
+    "planId": "da4063cf39f723af8be7bd30db52ed130408a3985571206503697a0d8d2a0719",
+    "assetId": "7d8250e23f934360be82a6271f9a985ad46a28da1ced97f163350cdc9aa54ea6",
+    "mp3Sha256": "7cfa9a4143d6757affef5458cd4cd75ee2eb22c09e71c54500be79b4c9e4fb4c",
+    "mp3Bytes": 1729724,
+    "seconds": 172.9054583333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 51.84583333333333,
+        "label": "Tekil-çoğul biçimleri ve çoğul isim grubunda artikel",
+        "anchors": [
+          "r19-t008-n001",
+          "r19-t008-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 52.03583333333333,
+        "end": 88.42391666666666,
+        "label": "Tekil-çoğul biçimleri ve çoğul isim grubunda artikel",
+        "anchors": [
+          "r19-t008-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 88.61391666666665,
+        "end": 120.82454166666665,
+        "label": "Tekil-çoğul biçimleri ve çoğul isim grubunda artikel",
+        "anchors": [
+          "r19-t008-n004",
+          "r19-t008-n005"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 121.01454166666664,
+        "end": 172.9054583333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t008-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-009",
+    "planId": "2b9eeb43c80524c79e7112c7a210d8e835c1fe37b6f1d26df6e4cab7d0d2ff6d",
+    "assetId": "e173e9fb46e37752a3962c435d2b113aa7c618fc4e370a8b96be1366ffb778d8",
+    "guideSha256": "d6573b5991eded9fced7e36e0df8ba7ec3fc6bf201193189b289f9f874debf5b",
+    "mp3Sha256": "5a9012cd3f8b5996f324e111b96434a90a0ddfb8eaef13104f032158f903cae4",
+    "mp3Bytes": 1061564,
+    "seconds": 106.09475,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 30.587125,
+        "label": "Belirli, belirsiz, sıfır ve olumsuz artikel seçimi",
+        "anchors": [
+          "r19-t009-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 30.777125,
+        "end": 60.821583333333336,
+        "label": "Belirli, belirsiz, sıfır ve olumsuz artikel seçimi",
+        "anchors": [
+          "r19-t009-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 61.011583333333334,
+        "end": 106.09475,
+        "label": "Belirli, belirsiz, sıfır ve olumsuz artikel seçimi",
+        "anchors": [
+          "r19-t009-n003",
+          "r19-t009-n004",
+          "r19-t009-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-010",
+    "planId": "18daf31a0e34c7837a306478e7c96b7c5120710806246d3c36da4e17c247b14d",
+    "assetId": "95ae7f8ab88460389f99991e6d0af4344233a93eb7015fd112162ed194728e06",
+    "mp3Sha256": "8b14b7511f4bf836b63036fa3034e84e299f82cf23f4a10ff0d94a8221755771",
+    "mp3Bytes": 3686444,
+    "seconds": 368.5750833333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 56.72654166666667,
+        "label": "İsimlerin cümledeki görevleri: dört hâl",
+        "anchors": [
+          "r19-t010-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 56.91654166666667,
+        "end": 91.77145833333333,
+        "label": "İsimlerin cümledeki görevleri: dört hâl",
+        "anchors": [
+          "r19-t010-n001",
+          "r19-t010-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 91.96145833333333,
+        "end": 150.922375,
+        "label": "İsimlerin cümledeki görevleri: dört hâl",
+        "anchors": [
+          "r19-t010-n003",
+          "r19-t010-n004",
+          "r19-t010-n005",
+          "r19-t010-n006"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 151.112375,
+        "end": 254.782375,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t010-n006",
+          "r19-t010-n007",
+          "r19-t010-n008"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 254.972375,
+        "end": 311.73508333333336,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t010-n008",
+          "r19-t010-n009",
+          "r19-t010-n010"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 311.9250833333333,
+        "end": 368.5750833333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t010-n011",
+          "r19-t010-n012"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-011",
+    "planId": "6587763f47b7844f4618fde5c3f0da701e72f2d019e06becbf73d2fc98876193",
+    "assetId": "c7ffdcdef29dd8b309866e6e3b28148831c0b1d85545f1f8453a0e180f074163",
+    "guideSha256": "bba3cd9813ac0baa3ebc85fcfcfa80c17d2a9807a780f1506b600e6ebb849709",
+    "mp3Sha256": "e98d15212ada5d81157c31c8a46603481871d83ee1583e1f226881132c90ef09",
+    "mp3Bytes": 4283804,
+    "seconds": 428.3111666666667,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 49.812416666666664,
+        "label": "İsim grubu ve hâl: n-Deklination, özel adlar ve çoğul biçimleri",
+        "anchors": [
+          "r19-t011-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 50.00241666666666,
+        "end": 94.2375,
+        "label": "İsim grubu ve hâl: n-Deklination, özel adlar ve çoğul biçimleri",
+        "anchors": [
+          "r19-t011-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 94.4275,
+        "end": 104.33020833333333,
+        "label": "İsim grubu ve hâl: n-Deklination, özel adlar ve çoğul biçimleri",
+        "anchors": [
+          "r19-t011-n002"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 104.52020833333333,
+        "end": 166.15070833333334,
+        "label": "İsim grubu ve hâl: n-Deklination, özel adlar ve çoğul biçimleri",
+        "anchors": [
+          "r19-t011-n003"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 166.34070833333334,
+        "end": 200.08383333333333,
+        "label": "İsim grubu ve hâl: n-Deklination, özel adlar ve çoğul biçimleri",
+        "anchors": [
+          "r19-t011-n003",
+          "r19-t011-n004"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 200.27383333333333,
+        "end": 255.1195,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t011-n005"
+        ]
+      },
+      {
+        "index": 6,
+        "start": 255.30949999999999,
+        "end": 306.3095833333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t011-n005",
+          "r19-t011-n006",
+          "r19-t011-n007"
+        ]
+      },
+      {
+        "index": 7,
+        "start": 306.4995833333333,
+        "end": 348.7005833333333,
+        "label": "Sık kullanılan zayıf isimler",
+        "anchors": [
+          "r19-t011-n008"
+        ]
+      },
+      {
+        "index": 8,
+        "start": 348.8905833333333,
+        "end": 408.104875,
+        "label": "Sık kullanılan zayıf isimler",
+        "anchors": [
+          "r19-t011-n009"
+        ]
+      },
+      {
+        "index": 9,
+        "start": 408.294875,
+        "end": 428.3111666666667,
+        "label": "Sık kullanılan zayıf isimler",
+        "anchors": [
+          "r19-t011-n009"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-013",
+    "planId": "e42655a3be5daff415a894287bad0cc0dbad6891c295fd29139c5b4670a2ce00",
+    "assetId": "942be65d6ecf5ff51ff1e1161053f006fe8620b163625bc04581855f6d00d8f4",
+    "guideSha256": "24fc30777643d4e0d3db03868ba0b7207832dcd4a9675698f67d51fcfb34439b",
+    "mp3Sha256": "94a3c88712b39b401d85fa9f2b391e14132cce21e71810622282136a609534c8",
+    "mp3Bytes": 2881244,
+    "seconds": 288.0617083333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 50.85008333333333,
+        "label": "Kişi zamirleri: Nominativ, Akkusativ ve Dativ",
+        "anchors": [
+          "r19-t013-n001",
+          "r19-t013-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 51.04008333333333,
+        "end": 99.41929166666665,
+        "label": "Kişi zamirleri: Nominativ, Akkusativ ve Dativ",
+        "anchors": [
+          "r19-t013-n003",
+          "r19-t013-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 99.60929166666665,
+        "end": 114.12591666666665,
+        "label": "Kişi zamirleri: Nominativ, Akkusativ ve Dativ",
+        "anchors": [
+          "r19-t013-n005"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 114.31591666666665,
+        "end": 162.20187499999997,
+        "label": "Kişi zamirleri: Nominativ, Akkusativ ve Dativ",
+        "anchors": [
+          "r19-t013-n006",
+          "r19-t013-n007"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 162.39187499999997,
+        "end": 222.00879166666664,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t013-n008",
+          "r19-t013-n009"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 222.19879166666664,
+        "end": 248.8329583333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t013-n010",
+          "r19-t013-n011"
+        ]
+      },
+      {
+        "index": 6,
+        "start": 249.0229583333333,
+        "end": 288.0617083333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t013-n012"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-015",
+    "planId": "b8246d69b6a81fd71d7c16c1827ef7fe49390e6fbe733bc7d0a4dbf0fe5acec1",
+    "assetId": "c3fd5907ffb1c58bf16230b1267a29037b01076333f014161d3e15a74a9db8b4",
+    "guideSha256": "e7b3ebf6130151bd52e8590bff4510f2229bd2cd9b27e177dd5410bec53574e8",
+    "mp3Sha256": "5444e0c9d87625d676f3139cd169eb93c8c3145a2b9c21a708669dd3daf3af4c",
+    "mp3Bytes": 1304204,
+    "seconds": 130.35524999999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 35.329625,
+        "label": "Soru zamirleri ve soru belirleyicileri: wer/wen/wem, was, welcher, was für",
+        "anchors": [
+          "r19-t015-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 35.519625,
+        "end": 60.17129166666666,
+        "label": "Soru zamirleri ve soru belirleyicileri: wer/wen/wem, was, welcher, was für",
+        "anchors": [
+          "r19-t015-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 60.36129166666666,
+        "end": 110.41591666666666,
+        "label": "Soru zamirleri ve soru belirleyicileri: wer/wen/wem, was, welcher, was für",
+        "anchors": [
+          "r19-t015-n003",
+          "r19-t015-n004",
+          "r19-t015-n005"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 110.60591666666666,
+        "end": 130.35524999999998,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t015-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-016",
+    "planId": "f7398f10d83e612d317bf93a43524d77b1fdfb956b3dc1f858fb6e9fbb0b2d66",
+    "assetId": "31e1a4af2ce20a4d117762b1b8404e855c2c2a5a2a5a7972ad9533707c369cd2",
+    "guideSha256": "6920186021e6a79142662a0dd2a565a978796bf095af0677e5d8fe6216de61bb",
+    "mp3Sha256": "2b24210bf887540645c6afafe9875f72259af9ecdbdd55ca781559311f0cc9d5",
+    "mp3Bytes": 859484,
+    "seconds": 85.87766666666667,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 39.88395833333333,
+        "label": "Kim, kimi, kime: soruyu cümlenin görevine göre kurmak",
+        "anchors": [
+          "r19-t016-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 40.07395833333333,
+        "end": 85.87766666666667,
+        "label": "Kim, kimi, kime: soruyu cümlenin görevine göre kurmak",
+        "anchors": [
+          "r19-t016-n002",
+          "r19-t016-n003"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-018",
+    "planId": "09a972c4c1607964d73e5d0e23be72bf0d8d958ec84be63a8bc04f06ec2cfecc",
+    "assetId": "7465c87fc8663669a96685aa00baa70f51b32ac79787c002cbc9766e1858e4eb",
+    "guideSha256": "c0477e7542bb008ab72c31ffe7ed73c553979a8693d620740da3b14681be9a6e",
+    "mp3Sha256": "01715adcd61ad8d875aa9d8e1d885353cdae43d72e35a8fd6a5b3ce63e76be9a",
+    "mp3Bytes": 899804,
+    "seconds": 89.91112499999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 34.66625,
+        "label": "Belirsiz ve kişisiz zamirler: es, man, jemand",
+        "anchors": [
+          "r19-t018-n001",
+          "r19-t018-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 34.856249999999996,
+        "end": 66.18208333333332,
+        "label": "Belirsiz ve kişisiz zamirler: es, man, jemand",
+        "anchors": [
+          "r19-t018-n003",
+          "r19-t018-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 66.37208333333332,
+        "end": 89.91112499999998,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t018-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-019",
+    "planId": "8e18ee718f401cbf625dfca20c6f7bbf9907c60740eb581a11c3c9261863f322",
+    "assetId": "6ba889cf0af22f425754675a9af9a177137ab10f7b74512b98afaa240c6b362d",
+    "guideSha256": "c53136d4c1c6412ab8127df483e12436b431d2f5e700d90c695bb7d27ebf3892",
+    "mp3Sha256": "91bac007d1aefc295715845b9c842406c94038dbed88adea4166b1946275edc8",
+    "mp3Bytes": 1846124,
+    "seconds": 184.5433333333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 36.203291666666665,
+        "label": "es: zamir, kişisiz özne, yer tutucu ve yan cümle işaretçisi",
+        "anchors": [
+          "r19-t019-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 36.39329166666666,
+        "end": 72.88374999999999,
+        "label": "es: zamir, kişisiz özne, yer tutucu ve yan cümle işaretçisi",
+        "anchors": [
+          "r19-t019-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 73.07374999999999,
+        "end": 124.52462499999999,
+        "label": "es: zamir, kişisiz özne, yer tutucu ve yan cümle işaretçisi",
+        "anchors": [
+          "r19-t019-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 124.71462499999998,
+        "end": 158.50812499999998,
+        "label": "es: zamir, kişisiz özne, yer tutucu ve yan cümle işaretçisi",
+        "anchors": [
+          "r19-t019-n004",
+          "r19-t019-n005"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 158.69812499999998,
+        "end": 184.5433333333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t019-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-020",
+    "planId": "398b1b7e36981284387ef66da8856b260cc6d2be4c0c9a0073d574fdafc8ffe6",
+    "assetId": "0e81e2079b80a7914b59dd94138c7a78d0f8ef584b192f92bc66cafc37cf2284",
+    "guideSha256": "c3cfb4ed05eda05b4a5068210083cffc50c367da023a5bfcc18d74327903173d",
+    "mp3Sha256": "fc219276a9067dafbf292f4734b8654b6afffdf261be4e259ad3c632b38b4152",
+    "mp3Bytes": 4015964,
+    "seconds": 401.54291666666666,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 38.025333333333336,
+        "label": "Dönüşlü ve karşılıklı zamirler: Akk/Dat seçimi, einander ve nesne ilişkisi",
+        "anchors": [
+          "r19-t020-n001",
+          "r19-t020-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 38.215333333333334,
+        "end": 71.17970833333334,
+        "label": "Dönüşlü ve karşılıklı zamirler: Akk/Dat seçimi, einander ve nesne ilişkisi",
+        "anchors": [
+          "r19-t020-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 71.36970833333334,
+        "end": 120.79616666666666,
+        "label": "Dönüşlü ve karşılıklı zamirler: Akk/Dat seçimi, einander ve nesne ilişkisi",
+        "anchors": [
+          "r19-t020-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 120.98616666666666,
+        "end": 167.396875,
+        "label": "Dönüşlü ve karşılıklı zamirler: Akk/Dat seçimi, einander ve nesne ilişkisi",
+        "anchors": [
+          "r19-t020-n005"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 167.586875,
+        "end": 216.94695833333333,
+        "label": "Dönüşlü ve karşılıklı zamirler: Akk/Dat seçimi, einander ve nesne ilişkisi",
+        "anchors": [
+          "r19-t020-n006",
+          "r19-t020-n007"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 217.13695833333333,
+        "end": 273.9771666666667,
+        "label": "Dönüşlü ve karşılıklı zamirler: Akk/Dat seçimi, einander ve nesne ilişkisi",
+        "anchors": [
+          "r19-t020-n008",
+          "r19-t020-n009",
+          "r19-t020-n010",
+          "r19-t020-n011",
+          "r19-t020-n012"
+        ]
+      },
+      {
+        "index": 6,
+        "start": 274.1671666666667,
+        "end": 328.13033333333334,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t020-n012",
+          "r19-t020-n013"
+        ]
+      },
+      {
+        "index": 7,
+        "start": 328.32033333333334,
+        "end": 347.44758333333334,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t020-n014"
+        ]
+      },
+      {
+        "index": 8,
+        "start": 347.63758333333334,
+        "end": 401.54291666666666,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t020-n015"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-021",
+    "planId": "ec132b450555388d597cbefc5aa8df7f158c6cea5841a06a58a2c7c7d8009c6b",
+    "assetId": "a5b92cb66a0e7319c1bd2d69b307d7832023ef7bd41cd81d68c61abc4bcd0e09",
+    "guideSha256": "49b4098434defad44718f285ca85f87c3f71a3c6aa3351f2d2ce91e31285c4a6",
+    "mp3Sha256": "bc256c915f0b9daccb2cd6f6e49ab8ac987d4cac7678f7835bda5e261874d30e",
+    "mp3Bytes": 1387724,
+    "seconds": 138.69745833333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 44.6225,
+        "label": "derselbe ve der gleiche arasındaki fark",
+        "anchors": [
+          "r19-t021-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 44.8125,
+        "end": 102.85879166666666,
+        "label": "derselbe ve der gleiche arasındaki fark",
+        "anchors": [
+          "r19-t021-n001",
+          "r19-t021-n002",
+          "r19-t021-n003",
+          "r19-t021-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 103.04879166666666,
+        "end": 138.69745833333332,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t021-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-022",
+    "planId": "cf460d6b51b725b3f4df110625fd53f647c5737e62563a5f2f1ee5c5dfbb276e",
+    "assetId": "f3c3f7ea5c33e9b259d2399fbc4f2eec0c0c6e8f37d8b7a32f115ae295d81ccc",
+    "guideSha256": "f25aaa423624027c46e9182a03c87bebf7ac4c7f48a126d57b4ef12fa2aa5f5d",
+    "mp3Sha256": "844b1672bc39873b62eb2fcbdfc6c0762fed49404ee6ddd3006d6515489a41be",
+    "mp3Bytes": 2230124,
+    "seconds": 222.9379583333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 29.7975,
+        "label": "Zamir ve gönderim: es, da/wo, Reflexiv ve derselbe",
+        "anchors": [
+          "r19-t022-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 29.9875,
+        "end": 79.79754166666666,
+        "label": "Zamir ve gönderim: es, da/wo, Reflexiv ve derselbe",
+        "anchors": [
+          "r19-t022-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 79.98754166666666,
+        "end": 108.11791666666666,
+        "label": "Zamir ve gönderim: es, da/wo, Reflexiv ve derselbe",
+        "anchors": [
+          "r19-t022-n002"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 108.30791666666666,
+        "end": 157.16454166666665,
+        "label": "Zamir ve gönderim: es, da/wo, Reflexiv ve derselbe",
+        "anchors": [
+          "r19-t022-n003",
+          "r19-t022-n004"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 157.35454166666665,
+        "end": 205.12249999999997,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t022-n005"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 205.31249999999997,
+        "end": 222.9379583333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t022-n005",
+          "r19-t022-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-023",
+    "planId": "6dabc133cf8929ab1abbc3c97224ee1568befbaf98f0c94383e39b69aaae5987",
+    "assetId": "5e982dc1a448d296b7278cfb7df0c4fd4bb8c8ea9605093c667451021350b0dc",
+    "guideSha256": "2083040200a2dd0783446e683240b97e3d51d0fcb3df65c293f170dcd9e89213",
+    "mp3Sha256": "cbfb584777f5cdf8e6e01604112c4d5d1ca37211e4a45f98802ef5332a7d7bad",
+    "mp3Bytes": 2697884,
+    "seconds": 269.728125,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 55.80254166666667,
+        "label": "Präsens çekimi, kişi ekleri ve sık kök değişimleri",
+        "anchors": [
+          "r19-t023-n001",
+          "r19-t023-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 55.99254166666667,
+        "end": 114.54354166666667,
+        "label": "Präsens çekimi, kişi ekleri ve sık kök değişimleri",
+        "anchors": [
+          "r19-t023-n003",
+          "r19-t023-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 114.73354166666667,
+        "end": 174.09808333333334,
+        "label": "Präsens çekimi, kişi ekleri ve sık kök değişimleri",
+        "anchors": [
+          "r19-t023-n005",
+          "r19-t023-n006"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 174.28808333333333,
+        "end": 243.78516666666667,
+        "label": "Präsens çekimi, kişi ekleri ve sık kök değişimleri",
+        "anchors": [
+          "r19-t023-n006",
+          "r19-t023-n007",
+          "r19-t023-n008"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 243.97516666666667,
+        "end": 269.728125,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t023-n009"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-024",
+    "planId": "b16a4a9c30db4df94235cd23454cd7d4557bfa70609fd549bc51fb184bef4cdf",
+    "assetId": "a98ae3dd6316e25cf60691a14def71a84fde339fed6f77226b64a067d9104415",
+    "guideSha256": "c9309ad42bd6389d5b54eb879af78349c5e4b103546bba3b0753c3574b89cc22",
+    "mp3Sha256": "5f870a5711b815640e7b2f4e57cabe43332c084fde66e42f18ebf0acb42d0e53",
+    "mp3Bytes": 2226764,
+    "seconds": 222.61512499999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 43.269041666666666,
+        "label": "Ayrılabilen ve ayrılamayan önekler; çekimli fiilin yerleşimi",
+        "anchors": [
+          "r19-t024-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 43.459041666666664,
+        "end": 93.964,
+        "label": "Ayrılabilen ve ayrılamayan önekler; çekimli fiilin yerleşimi",
+        "anchors": [
+          "r19-t024-n002",
+          "r19-t024-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 94.154,
+        "end": 125.62025,
+        "label": "Ayrılabilen ve ayrılamayan önekler; çekimli fiilin yerleşimi",
+        "anchors": [
+          "r19-t024-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 125.81025,
+        "end": 166.34283333333332,
+        "label": "Ayrılabilen ve ayrılamayan önekler; çekimli fiilin yerleşimi",
+        "anchors": [
+          "r19-t024-n005",
+          "r19-t024-n006"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 166.53283333333331,
+        "end": 217.78029166666664,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t024-n007"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 217.97029166666664,
+        "end": 222.61512499999998,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t024-n007"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-025",
+    "planId": "8dd9f73408fcca0d35a6a229c4460143e14ca7a0e8605708ab454207f0e42833",
+    "assetId": "e2bf6a44922531c96936794ab8ad864309e4b8f335bfaa19ee009fa0e510f59d",
+    "guideSha256": "42d286d44c1caf59a95b23883e8a8d79ac1670d5d5137f20f6d3043a7b34d012",
+    "mp3Sha256": "d9c8cb9678c98ef27b9265fb42cceb408d4ccf550b78cb88a8f6691cffcfdd78",
+    "mp3Bytes": 1909244,
+    "seconds": 190.84829166666668,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 42.061791666666664,
+        "label": "Günlük hayatta ayrılan ve ayrılmayan fiiller",
+        "anchors": [
+          "r19-t025-n001",
+          "r19-t025-n002",
+          "r19-t025-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 42.25179166666666,
+        "end": 95.15683333333334,
+        "label": "Günlük hayatta ayrılan ve ayrılmayan fiiller",
+        "anchors": [
+          "r19-t025-n004",
+          "r19-t025-n005"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 95.34683333333334,
+        "end": 153.84866666666667,
+        "label": "Günlük hayatta ayrılan ve ayrılmayan fiiller",
+        "anchors": [
+          "r19-t025-n006",
+          "r19-t025-n007"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 154.03866666666667,
+        "end": 190.84829166666668,
+        "label": "Günlük hayatta ayrılan ve ayrılmayan fiiller",
+        "anchors": [
+          "r19-t025-n008",
+          "r19-t025-n009",
+          "r19-t025-n010"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-026",
+    "planId": "6875645f98f04756b043cc9a223948a0f6807f9122d40c59d74a2c104977a8d3",
+    "assetId": "160bea0849851514dad1c237889fccaa50271a5f1e5478a4376bbb602832a206",
+    "guideSha256": "4ece08150b9972bdad8510225eeb10dab1cc750ee33046bc58e6653ab96d691a",
+    "mp3Sha256": "fcfe195492ae242ed791a4a7d8a13f5b01ae8a547135cb9d8c1a0481d89c48ed",
+    "mp3Bytes": 2179004,
+    "seconds": 217.84741666666665,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 49.402,
+        "label": "Bir günü baştan sona anlatmak",
+        "anchors": [
+          "r19-t026-n001",
+          "r19-t026-n002",
+          "r19-t026-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 49.592,
+        "end": 85.55558333333333,
+        "label": "Bir günü baştan sona anlatmak",
+        "anchors": [
+          "r19-t026-n004",
+          "r19-t026-n005"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 85.74558333333333,
+        "end": 118.39304166666666,
+        "label": "Bir günü baştan sona anlatmak",
+        "anchors": [
+          "r19-t026-n006"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 118.58304166666666,
+        "end": 146.58495833333333,
+        "label": "Bir günü baştan sona anlatmak",
+        "anchors": [
+          "r19-t026-n007"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 146.77495833333333,
+        "end": 183.89054166666665,
+        "label": "Bir günü baştan sona anlatmak",
+        "anchors": [
+          "r19-t026-n008"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 184.08054166666665,
+        "end": 217.84741666666665,
+        "label": "Bir günü baştan sona anlatmak",
+        "anchors": [
+          "r19-t026-n009"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-028",
+    "planId": "28e34a31a46c5e7d51c3e64d5c60412b8a98756a79167bd9ec14928b5496051a",
+    "assetId": "606acafea66768dbc10c7e3df246f5341f32dadc55219d060705e0ade81789ff",
+    "guideSha256": "3bb4f15236544ebf0443f42b25386d1f0e6d3383297bfdad8cfcb30a21376ba1",
+    "mp3Sha256": "ac22482bef55f92c3155f337334ca0b538b33f141372c5fe1b0e69526cd250a2",
+    "mp3Bytes": 1187804,
+    "seconds": 118.72099999999999,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 47.053,
+        "label": "İki nesneli fiillerde Dat/Akk ve zamir sırası",
+        "anchors": [
+          "r19-t028-n001",
+          "fiiller-nesne-edat-ve-ma-iki-nesneli-fiillerde-dat-akk-ve-zamir-sir"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 47.242999999999995,
+        "end": 92.45854166666666,
+        "label": "İki nesneli fiillerde Dat/Akk ve zamir sırası",
+        "anchors": [
+          "fiiller-nesne-edat-ve-ma-iki-nesneli-fiillerde-dat-akk-ve-zamir-sir",
+          "r19-t028-n002",
+          "r19-t028-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 92.64854166666666,
+        "end": 118.72099999999999,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t028-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-029",
+    "planId": "aec5713fa4f3a1b32c12c9ac796f4ba27c50417ad032969d42ee4a9f0640e3e2",
+    "assetId": "f732434cd066e68b294a38534d2e9ff60120c5770d45cd1bd4e27e9ba1d4a7b0",
+    "guideSha256": "950f81ffbc6ad0c068cc7ea2e5f870ef6727009a44865d4b3793ba64a4477040",
+    "mp3Sha256": "caef6a1e57fab0a345951a247ec374db8cbed719f78c0afa05aea238f77f99a0",
+    "mp3Bytes": 2135324,
+    "seconds": 213.45862499999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 60.107,
+        "label": "Birine bir şey vermek, göndermek ve anlatmak",
+        "anchors": [
+          "r19-t029-n001",
+          "r19-t029-n002",
+          "r19-t029-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 60.297,
+        "end": 133.65812499999998,
+        "label": "Birine bir şey vermek, göndermek ve anlatmak",
+        "anchors": [
+          "r19-t029-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 133.84812499999998,
+        "end": 159.18037499999997,
+        "label": "Birine bir şey vermek, göndermek ve anlatmak",
+        "anchors": [
+          "r19-t029-n004",
+          "r19-t029-n005"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 159.37037499999997,
+        "end": 213.45862499999998,
+        "label": "Birine bir şey vermek, göndermek ve anlatmak",
+        "anchors": [
+          "r19-t029-n006",
+          "r19-t029-n007"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-030",
+    "planId": "e3bdf8cda3a82c584055f62a7298a79a57fa7dca2b0eaf059d077d41c32e6050",
+    "assetId": "1c8c976c558f17623bf3bd90a556f0001a431621eb12a440c657c44ce40bdbbf",
+    "guideSha256": "12b9163b7e3f4ad44bb01301a9e935adac8663b0227d56a000b02267b5c29f99",
+    "mp3Sha256": "e6a1c66b8058fed0408fa1420737b89335b65b51c51c342fcad7805de9b69cc1",
+    "mp3Bytes": 1297244,
+    "seconds": 129.656625,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 56.943041666666666,
+        "label": "Modal fiiller + yalın mastar; izin, yetenek, zorunluluk, tavsiye ve istek",
+        "anchors": [
+          "r19-t030-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 57.133041666666664,
+        "end": 97.76883333333333,
+        "label": "Modal fiiller + yalın mastar; izin, yetenek, zorunluluk, tavsiye ve istek",
+        "anchors": [
+          "r19-t030-n001",
+          "r19-t030-n002",
+          "r19-t030-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 97.95883333333333,
+        "end": 129.656625,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t030-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-031",
+    "planId": "b9a8ec5bf85180cb5dea53943f1332b13f7a5e9c8b29223a53f0fe44005f9fbb",
+    "assetId": "727ed7f3ae5b02c1cac18e73f8b1efef59b984ac696fce39b4417145a2291e34",
+    "guideSha256": "3373341dbfe6faf9663da16e5f80f6fedaa79035e2905ea82b8142939bf03d4b",
+    "mp3Sha256": "813deddc72a70e1c2a1022e09dc1446b743c8b86eed3af8ac1fab99575d68092",
+    "mp3Bytes": 1159724,
+    "seconds": 115.90837499999999,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 38.206541666666666,
+        "label": "Imperativ: du, ihr, Sie ve sein biçimleri",
+        "anchors": [
+          "r19-t031-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 38.396541666666664,
+        "end": 91.44149999999999,
+        "label": "Imperativ: du, ihr, Sie ve sein biçimleri",
+        "anchors": [
+          "r19-t031-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 91.63149999999999,
+        "end": 115.90837499999999,
+        "label": "Imperativ: du, ihr, Sie ve sein biçimleri",
+        "anchors": [
+          "r19-t031-n002",
+          "r19-t031-n003",
+          "r19-t031-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-032",
+    "planId": "9d348e1dc1fe8f526295d72636e13281904d3e93fb08f71a9ef60d02b342eec9",
+    "assetId": "91413d234407b0becec63df3bb3fc4bb8cfd7d86b690c3d9b9e8ad18feb71943",
+    "guideSha256": "ee74e831db45e523d259dfa080d798ceeb8d137e6be3458d69a5d0983b33672c",
+    "mp3Sha256": "a4133ec14c89906340294eda787dc674cb51930ad188d889202f71f6eff4b67d",
+    "mp3Bytes": 1912844,
+    "seconds": 191.22745833333335,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 34.163833333333336,
+        "label": "Rica ve yönlendirme cümleleri",
+        "anchors": [
+          "r19-t032-n001",
+          "r19-t032-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 34.353833333333334,
+        "end": 105.53787500000001,
+        "label": "Rica ve yönlendirme cümleleri",
+        "anchors": [
+          "r19-t032-n003",
+          "r19-t032-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 105.72787500000001,
+        "end": 155.51695833333335,
+        "label": "Rica ve yönlendirme cümleleri",
+        "anchors": [
+          "r19-t032-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 155.70695833333335,
+        "end": 191.22745833333335,
+        "label": "Rica ve yönlendirme cümleleri",
+        "anchors": [
+          "r19-t032-n004",
+          "r19-t032-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-033",
+    "planId": "a1fdb6140ce17b76479c9ef737aca716c2dca341f809052fbad2e3fb5192bd89",
+    "assetId": "270770e017185e9ff926a174c437b5d6897b8ae0dbe49e0757343484a4f47795",
+    "guideSha256": "4b792a2a6468796696ab9136003840e650d454c79253855f530b32b5312526b7",
+    "mp3Sha256": "23c4efce33f3eb34abe1f0a6bbfef5f3fd14a05ec5fdc9d8480490df42ef86b5",
+    "mp3Bytes": 1870364,
+    "seconds": 186.96949999999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 36.73133333333333,
+        "label": "lassen + yalın mastar: yaptırma/bırakma ve Perfekt örüntüsü",
+        "anchors": [
+          "r19-t033-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 36.92133333333333,
+        "end": 66.67304166666666,
+        "label": "lassen + yalın mastar: yaptırma/bırakma ve Perfekt örüntüsü",
+        "anchors": [
+          "r19-t033-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 66.86304166666666,
+        "end": 93.56991666666666,
+        "label": "lassen + yalın mastar: yaptırma/bırakma ve Perfekt örüntüsü",
+        "anchors": [
+          "r19-t033-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 93.75991666666665,
+        "end": 132.85037499999999,
+        "label": "lassen + yalın mastar: yaptırma/bırakma ve Perfekt örüntüsü",
+        "anchors": [
+          "r19-t033-n004",
+          "r19-t033-n005"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 133.04037499999998,
+        "end": 178.3442083333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t033-n006"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 178.5342083333333,
+        "end": 186.96949999999998,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t033-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-034",
+    "planId": "4513309f53bd3a45d093d12897d306e471184c9702b443ea5e9ae1216e9d9802",
+    "assetId": "f797c3893b982f1a7631647911961e64bcc03f95734f0a005f03252b9fdf0b09",
+    "guideSha256": "ac4052de32571725796c990d94af6cc7e9f89e9e43f79515daad655e9c51a1cc",
+    "mp3Sha256": "0e4918ee583f669b99481fbda752bc656227808c10442f112d95b07d06d8aa99",
+    "mp3Bytes": 802364,
+    "seconds": 80.17879166666667,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 43.073708333333336,
+        "label": "Bırakmak, yaptırmak ve birlikte bir şey önermek",
+        "anchors": [
+          "r19-t034-n001",
+          "r19-t034-n002",
+          "r19-t034-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 43.263708333333334,
+        "end": 80.17879166666667,
+        "label": "Bırakmak, yaptırmak ve birlikte bir şey önermek",
+        "anchors": [
+          "r19-t034-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-036",
+    "planId": "cf37e79bb7f550d3ec337aa13f0be40172b4785d20153331daf1fe6a492e57aa",
+    "assetId": "4ca1270ce4aad0c60a679b7165dce04a030fe1769d5d504e29d71378835812cf",
+    "guideSha256": "7587a48be9f16815f199c1dfc4cb7d52af5edbd0c9b97b553699bfa0f658d86d",
+    "mp3Sha256": "99779b65394754073546b83e5f85ee99827f5a821496591b8c4cedb737dd07f8",
+    "mp3Bytes": 1089644,
+    "seconds": 108.89912499999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 51.723416666666665,
+        "label": "Sabit Akkusativ- ve Dativ-edatları",
+        "anchors": [
+          "r19-t036-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 51.91341666666666,
+        "end": 87.29024999999999,
+        "label": "Sabit Akkusativ- ve Dativ-edatları",
+        "anchors": [
+          "r19-t036-n002",
+          "r19-t036-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 87.48024999999998,
+        "end": 108.89912499999998,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t036-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-037",
+    "planId": "2d01231fd4dbf9ffba2350317cc933f35641122bf63be1dcedc460acbf8e0d7d",
+    "assetId": "a5b0825ddeff7ce4ad57ad4a5eb3e8365a32f90f88a49f953c7d864f952a7134",
+    "guideSha256": "5d1b6bb92ef808810619d750cc741b799646b35a3457216a111d99e9ca6db115",
+    "mp3Sha256": "7cd8b3aa200507011d754a3e29d06bbe5830e38266f0e8e4a4cb7cc39b64fdb5",
+    "mp3Bytes": 1963004,
+    "seconds": 196.22970833333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 32.31,
+        "label": "Für, ohne ve Dativ isteyen fiiller",
+        "anchors": [
+          "r19-t037-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 32.5,
+        "end": 83.90183333333334,
+        "label": "Für, ohne ve Dativ isteyen fiiller",
+        "anchors": [
+          "r19-t037-n002",
+          "r19-t037-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 84.09183333333334,
+        "end": 125.41479166666667,
+        "label": "Für, ohne ve Dativ isteyen fiiller",
+        "anchors": [
+          "r19-t037-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 125.60479166666667,
+        "end": 159.52841666666666,
+        "label": "Für, ohne ve Dativ isteyen fiiller",
+        "anchors": [
+          "r19-t037-n005",
+          "r19-t037-n006"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 159.71841666666666,
+        "end": 196.22970833333332,
+        "label": "Für, ohne ve Dativ isteyen fiiller",
+        "anchors": [
+          "r19-t037-n007",
+          "r19-t037-n008"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-038",
+    "planId": "81cccebb9dafad16ed8ad403b48f1020c780343cb4c2799a7145bdb228b88375",
+    "assetId": "6243ea49ff4f207c999b5ed5af324fa6301ca90de3afe14284a6d4ab80a04c71",
+    "guideSha256": "3aacb51dcc44527c6abd25c85dad357a0c078812add0e708a6f197ee385901c2",
+    "mp3Sha256": "e6135df69e583041e37abe4a980ef1fa516681e04a6a7a706af64e21d3384627",
+    "mp3Bytes": 1214684,
+    "seconds": 121.40870833333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 60.16079166666667,
+        "label": "Wechselpräpositionen: Wo + Dativ, Wohin + Akkusativ; konum ve hedef",
+        "anchors": [
+          "r19-t038-n001",
+          "edatlar-nerede-nereye-ne-wechselprapositionen-wo-dativ-wohin-akkusa"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 60.350791666666666,
+        "end": 98.93554166666667,
+        "label": "Wechselpräpositionen: Wo + Dativ, Wohin + Akkusativ; konum ve hedef",
+        "anchors": [
+          "r19-t038-n002",
+          "r19-t038-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 99.12554166666666,
+        "end": 121.40870833333332,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t038-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-039",
+    "planId": "6ed14f2f2fa23ef9030e0a1c9217d4d0f7bc4281c8dba4b7057baac8b3163a26",
+    "assetId": "4cef2642d68ddb897188aac77fc9ae54ed0808d119b0adb37f4fed46ef4b92fb",
+    "guideSha256": "76002c045a66e79f876512e97666865cc0d8653a5e8e6a9562781bdd19d3997d",
+    "mp3Sha256": "23bfce72c17a5e0b0eaf8d66d195dd316097193d8bfcd913f314918b0a3bea08",
+    "mp3Bytes": 2201804,
+    "seconds": 220.11104166666664,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 42.4265,
+        "label": "Konum ve yerleştirme fiil çiftleri: liegen/legen, stehen/stellen, sitzen/setzen, hängen",
+        "anchors": [
+          "r19-t039-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 42.616499999999995,
+        "end": 58.53274999999999,
+        "label": "Konum ve yerleştirme fiil çiftleri: liegen/legen, stehen/stellen, sitzen/setzen, hängen",
+        "anchors": [
+          "r19-t039-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 58.72274999999999,
+        "end": 98.87699999999998,
+        "label": "Konum ve yerleştirme fiil çiftleri: liegen/legen, stehen/stellen, sitzen/setzen, hängen",
+        "anchors": [
+          "r19-t039-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 99.06699999999998,
+        "end": 155.8854583333333,
+        "label": "Konum ve yerleştirme fiil çiftleri: liegen/legen, stehen/stellen, sitzen/setzen, hängen",
+        "anchors": [
+          "r19-t039-n004",
+          "r19-t039-n005"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 156.0754583333333,
+        "end": 216.6622083333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t039-n006"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 216.8522083333333,
+        "end": 220.11104166666664,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t039-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-040",
+    "planId": "690fb80e12ad6ea546ebfea94a846a483313edaf468851ce5d2b3cee29495635",
+    "assetId": "430df2b60401ad0b8183d6c444e931c681a0946f1b932eb18633ffc36bf4ee30",
+    "guideSha256": "7ea0f3f6a1624d3453e85a81efe6039adeb9bb91d4bdca86fd77cb66e83f6e63",
+    "mp3Sha256": "6758ac7d2df07fda6571f4f2688083b7273dccb9b81b95293435b4ed44f6c7da",
+    "mp3Bytes": 1668524,
+    "seconds": 166.787,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 57.153875,
+        "label": "Eşyaların yeri ve yerleştirilmesi",
+        "anchors": [
+          "r19-t040-n001",
+          "r19-t040-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 57.343875,
+        "end": 102.110375,
+        "label": "Eşyaların yeri ve yerleştirilmesi",
+        "anchors": [
+          "r19-t040-n002",
+          "r19-t040-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 102.300375,
+        "end": 135.56158333333335,
+        "label": "Eşyaların yeri ve yerleştirilmesi",
+        "anchors": [
+          "r19-t040-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 135.75158333333334,
+        "end": 166.787,
+        "label": "Eşyaların yeri ve yerleştirilmesi",
+        "anchors": [
+          "r19-t040-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-041",
+    "planId": "2d69908dd88376024d9de3a25ac112c6bf44e5ca738b67d1acb465f05224d920",
+    "assetId": "5c3d6c5cb5647e262f2a7eea8994bd377dfcacb9955899f236c967c4a0c426b0",
+    "guideSha256": "03d9a9f642d179e4adf17325865a2f83b8e888cbbd821296b83b839b04995bd9",
+    "mp3Sha256": "fd3f437245ff5303ad8c8793815c99544038523f611f598a3a4c004b3df01a59",
+    "mp3Bytes": 951404,
+    "seconds": 95.085625,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 48.61533333333333,
+        "label": "Yön, köken ve kurum/ülke adları: nach, in, aus, von, zu, bei",
+        "anchors": [
+          "r19-t041-n001",
+          "r19-t041-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 48.80533333333333,
+        "end": 95.085625,
+        "label": "Yön, köken ve kurum/ülke adları: nach, in, aus, von, zu, bei",
+        "anchors": [
+          "r19-t041-n003",
+          "r19-t041-n004",
+          "r19-t041-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-042",
+    "planId": "4ed05c50e44fce18478f844d519d758a88c80dda734efa564e761b4e38b6055c",
+    "assetId": "c42c37478513558970a7ad653723296d9281f2ccf0c609a1a0e49c7d9dbbbd7f",
+    "guideSha256": "f5ed1a3202798301707ccc5ec1237c00249a21e43560e6dd8c1d0f3633320d36",
+    "mp3Sha256": "b05ccc33715eb5081010898b51033aecf3065ba1049bd3145709fecd5d306332",
+    "mp3Bytes": 1343084,
+    "seconds": 134.25175000000002,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 39.6295,
+        "label": "Bir yerde bulunmak ve bir yere gitmek",
+        "anchors": [
+          "r19-t042-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 39.8195,
+        "end": 98.10662500000001,
+        "label": "Bir yerde bulunmak ve bir yere gitmek",
+        "anchors": [
+          "r19-t042-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 98.296625,
+        "end": 134.25175000000002,
+        "label": "Bir yerde bulunmak ve bir yere gitmek",
+        "anchors": [
+          "r19-t042-n002",
+          "r19-t042-n003"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-043",
+    "planId": "f2e8c91b0e07eea01f5da4731badcde8a0284529ab2a9e643ed978ef776c764a",
+    "assetId": "b254caafd835c87bbdd21c98bc0e2a21b6d4482b34e55fb27222131a695b5093",
+    "guideSha256": "1970bbe2b7cb5ecfcbbb78d059a832c4a8d07e00b17dd363a798b57defd89009",
+    "mp3Sha256": "4f0fe34c48f942773d2300b68373f74113c7e40c54a47577752affe0b107a2bc",
+    "mp3Bytes": 1584764,
+    "seconds": 158.41225,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 39.21370833333334,
+        "label": "Hedef ve konum için yerleşik edat seçimi",
+        "anchors": [
+          "r19-t043-n001",
+          "r19-t043-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 39.403708333333334,
+        "end": 85.71920833333334,
+        "label": "Hedef ve konum için yerleşik edat seçimi",
+        "anchors": [
+          "r19-t043-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 85.90920833333334,
+        "end": 145.74020833333333,
+        "label": "Hedef ve konum için yerleşik edat seçimi",
+        "anchors": [
+          "r19-t043-n004",
+          "r19-t043-n005",
+          "r19-t043-n006",
+          "r19-t043-n007"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 145.93020833333333,
+        "end": 158.41225,
+        "label": "Hedef ve konum için yerleşik edat seçimi",
+        "anchors": [
+          "r19-t043-n007"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-045",
+    "planId": "8f63ecd1091bb4defd73ab49ccea4fe1abf9caa5ee0c981a9129e0960b9827dc",
+    "assetId": "245d310c4a53f87b61966def39a9b0e60c2e338ecd3134817fbfd3f76ec496b5",
+    "guideSha256": "b460e2ec43d4409a82468102cb8bd7fe7e3aedd1799f6033616bb92b42472d89",
+    "mp3Sha256": "1fe405eeb99acb2f97b21388b4dfebef818ff02d11cdb0dc4633772f11111ff7",
+    "mp3Bytes": 1468364,
+    "seconds": 146.78245833333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 45.824416666666664,
+        "label": "Bir yerin karşısında, önünden ve içinden geçmek",
+        "anchors": [
+          "r19-t045-n001",
+          "r19-t045-n002",
+          "r19-t045-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 46.01441666666666,
+        "end": 64.04033333333334,
+        "label": "Bir yerin karşısında, önünden ve içinden geçmek",
+        "anchors": [
+          "r19-t045-n004",
+          "r19-t045-n005"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 64.23033333333333,
+        "end": 99.15245833333333,
+        "label": "Bir yerin karşısında, önünden ve içinden geçmek",
+        "anchors": [
+          "r19-t045-n006"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 99.34245833333333,
+        "end": 146.78245833333332,
+        "label": "Bir yerin karşısında, önünden ve içinden geçmek",
+        "anchors": [
+          "r19-t045-n007",
+          "r19-t045-n008",
+          "r19-t045-n009"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-049",
+    "planId": "663c31165e5ad618d919c8ae3d6a6f655d509fbccd04e10aac5f5a947de815aa",
+    "assetId": "93d16595657d65d51276c7d31615f9b73d76ff7eabd4209c6c7676e46d898697",
+    "guideSha256": "e0d6dd6646832d90c9576a04519fc349a56575a1f3ee7e6b98b340034ee7cb8a",
+    "mp3Sha256": "33250d8062150ef43fbf6e45a65d41e14e2186eb9985c6f70380e0aa8ca6dced",
+    "mp3Bytes": 1652924,
+    "seconds": 165.22033333333331,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 35.627291666666665,
+        "label": "Zamanı ve randevuyu netleştirmek",
+        "anchors": [
+          "r19-t049-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 35.81729166666666,
+        "end": 72.76862499999999,
+        "label": "Zamanı ve randevuyu netleştirmek",
+        "anchors": [
+          "r19-t049-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 72.95862499999998,
+        "end": 130.36666666666665,
+        "label": "Zamanı ve randevuyu netleştirmek",
+        "anchors": [
+          "r19-t049-n003",
+          "r19-t049-n004",
+          "r19-t049-n005"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 130.55666666666664,
+        "end": 165.22033333333331,
+        "label": "Örnekler",
+        "anchors": [
+          "r19-t049-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-050",
+    "planId": "ecf387b091669ec4898275aa897b864c568bd6e13f3ca97a0584d1b549621320",
+    "assetId": "19eec8df35ac99226e7dcc45c6fe75d72d6981a8d5dda43296cb1659ea01d5e9",
+    "guideSha256": "b38f5622d7621da0c755526d60580ff69ca526279bdd8f152796c2367be36ed7",
+    "mp3Sha256": "b50b5e593c94ad35961a5fa19407f650edca51d36e9778a48f0270515782105b",
+    "mp3Bytes": 1651724,
+    "seconds": 165.116625,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 59.97366666666667,
+        "label": "Tarih, sıra sayıları ve schon / erst",
+        "anchors": [
+          "r19-t050-n001",
+          "r19-t050-n002",
+          "r19-t050-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 60.163666666666664,
+        "end": 119.22941666666667,
+        "label": "Tarih, sıra sayıları ve schon / erst",
+        "anchors": [
+          "r19-t050-n004",
+          "r19-t050-n005"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 119.41941666666666,
+        "end": 165.116625,
+        "label": "Tarih, sıra sayıları ve schon / erst",
+        "anchors": [
+          "r19-t050-n006",
+          "r19-t050-n007",
+          "r19-t050-n008",
+          "r19-t050-n009"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-051",
+    "planId": "1a330086ad420b9a5dda59c46654a082a51a41f3818f5e5129b61ef20f471f30",
+    "assetId": "59c44d6f98399c0d49934d3f6ffc1a46bd05d87e280f3949bb4471a9f493c414",
+    "guideSha256": "1e485682d4d03d9f5c7e8afde89a9293012643e5a4c8a559bbf9d57a09267a8e",
+    "mp3Sha256": "5ca7206b3219a383b591ef88ef0e300fb38f198346ba2225048fc56a001f8f33",
+    "mp3Bytes": 1232684,
+    "seconds": 123.20470833333331,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 39.933166666666665,
+        "label": "Başlangıç ve bitiş zamanlarını belirtmek",
+        "anchors": [
+          "r19-t051-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 40.12316666666666,
+        "end": 94.68187499999999,
+        "label": "Başlangıç ve bitiş zamanlarını belirtmek",
+        "anchors": [
+          "r19-t051-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 94.87187499999999,
+        "end": 123.20470833333331,
+        "label": "Başlangıç ve bitiş zamanlarını belirtmek",
+        "anchors": [
+          "r19-t051-n003"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-053",
+    "planId": "eed953cc7a77774bd95622c9720a057c9214a6628fdd8b8f90460d3703fab0b9",
+    "assetId": "2b76eeb5cee5e098d488155226f47176c7fd4a1400f516859b09eaaac99428a7",
+    "guideSha256": "c447713fd99b8190c540a77e67341dd08ef8966ffd6180586852d6549ae2033f",
+    "mp3Sha256": "e238dc641980aed47d82636adb3e33d742e2c1f1aaacd66a3b1aeb1c20afda4b",
+    "mp3Bytes": 1584284,
+    "seconds": 158.36795833333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 47.72658333333333,
+        "label": "Planlanan süre, bir yıldan uzun süre ve günlük kalıplar",
+        "anchors": [
+          "r19-t053-n001",
+          "r19-t053-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 47.91658333333333,
+        "end": 84.45383333333334,
+        "label": "Planlanan süre, bir yıldan uzun süre ve günlük kalıplar",
+        "anchors": [
+          "r19-t053-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 84.64383333333333,
+        "end": 115.29358333333333,
+        "label": "Planlanan süre, bir yıldan uzun süre ve günlük kalıplar",
+        "anchors": [
+          "r19-t053-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 115.48358333333333,
+        "end": 158.36795833333332,
+        "label": "Planlanan süre, bir yıldan uzun süre ve günlük kalıplar",
+        "anchors": [
+          "r19-t053-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-054",
+    "planId": "f0975783ee53afda318583073d90fa37b68b353bdbc849b4a2c387e11c7cb161",
+    "assetId": "a9fe7585a54bcd5f94185ad0120e77093278f4acc07ce76167b68c0c2db2b55e",
+    "guideSha256": "278cecdcf144483462dee60de5fdf28a768adb5c77c311c9ba3ce0cd7b7de8eb",
+    "mp3Sha256": "af4123f7f21b27af492d10b78dc8ee5bca7ec5b44a05ef392b9fa3f8b29fbbaa",
+    "mp3Bytes": 1260044,
+    "seconds": 125.93408333333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 28.636541666666666,
+        "label": "İki zaman arasında ve düzenli olarak",
+        "anchors": [
+          "r19-t054-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 28.826541666666667,
+        "end": 60.940875000000005,
+        "label": "İki zaman arasında ve düzenli olarak",
+        "anchors": [
+          "r19-t054-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 61.130875,
+        "end": 106.8155,
+        "label": "İki zaman arasında ve düzenli olarak",
+        "anchors": [
+          "r19-t054-n003",
+          "r19-t054-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 107.0055,
+        "end": 125.93408333333333,
+        "label": "İki zaman arasında ve düzenli olarak",
+        "anchors": [
+          "r19-t054-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-055",
+    "planId": "07ee6fb9332c0edfa0e8d1640e290492905f554a823652381e8ece1970c405e8",
+    "assetId": "f400735a124e2224a019a825775c8ba7e93dd2e045231cfa706ffa1cb51bab2e",
+    "guideSha256": "6cb1fa9c22391053e6f9524d1d28c373045077c6aad83511335943f116a91d4b",
+    "mp3Sha256": "6dd6ed9674930b9d1b127a204270554b7d12cc20349bd9a8f6cb5287729eb90a",
+    "mp3Bytes": 1858364,
+    "seconds": 185.76445833333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 29.965666666666667,
+        "label": "Başlangıçtan bugüne ve bir sınıra kadar",
+        "anchors": [
+          "r19-t055-n001",
+          "r19-t055-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 30.15566666666667,
+        "end": 81.07470833333333,
+        "label": "Başlangıçtan bugüne ve bir sınıra kadar",
+        "anchors": [
+          "r19-t055-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 81.26470833333333,
+        "end": 116.68045833333333,
+        "label": "Başlangıçtan bugüne ve bir sınıra kadar",
+        "anchors": [
+          "r19-t055-n004",
+          "r19-t055-n005"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 116.87045833333333,
+        "end": 147.260875,
+        "label": "Başlangıçtan bugüne ve bir sınıra kadar",
+        "anchors": [
+          "r19-t055-n006",
+          "r19-t055-n007"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 147.450875,
+        "end": 185.76445833333332,
+        "label": "Başlangıçtan bugüne ve bir sınıra kadar",
+        "anchors": [
+          "r19-t055-n008",
+          "r19-t055-n009",
+          "r19-t055-n010"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-056",
+    "planId": "ecca9433fdbe11457f8e5eae4ccdffd8bbe87ad3df8b96f3f759fdfa11139688",
+    "assetId": "dab2c752e54aaab9762681bc8c34dfe2044bc0b985e21d6e829169173dc0d476",
+    "guideSha256": "6623ef0f57b771c0ad90b04d6c83a04dd6fd2df07c84887b5ba5c6851fdc0f1c",
+    "mp3Sha256": "06c6fd5d96a8ba7fc2a40d454e93e5e97228d1b82ef8b3efffbdb7c9ed8af28e",
+    "mp3Bytes": 1765004,
+    "seconds": 176.44133333333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 24.982625,
+        "label": "Genitiv ve trotz ile isim grubunu doğru kurmak",
+        "anchors": [
+          "r19-t056-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 25.172625,
+        "end": 68.10741666666667,
+        "label": "Genitiv ve trotz ile isim grubunu doğru kurmak",
+        "anchors": [
+          "r19-t056-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 68.29741666666666,
+        "end": 110.645375,
+        "label": "Genitiv ve trotz ile isim grubunu doğru kurmak",
+        "anchors": [
+          "r19-t056-n003",
+          "r19-t056-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 110.835375,
+        "end": 152.99816666666666,
+        "label": "Genitiv ve trotz ile isim grubunu doğru kurmak",
+        "anchors": [
+          "r19-t056-n005"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 153.18816666666666,
+        "end": 176.44133333333332,
+        "label": "Genitiv ve trotz ile isim grubunu doğru kurmak",
+        "anchors": [
+          "r19-t056-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-058",
+    "planId": "601befacc74abf0aff8abeaa2d95aee610090593f3b0acaf9681166af18cdcce",
+    "assetId": "9da694faf2d3e9f134ddfb57244ddae7043d800ac777d032fe0d012cf51318bc",
+    "guideSha256": "6e51f3d34b6863968621aa62d47f9b83759e3b68289dadd0cb7dd8024d6af0db",
+    "mp3Sha256": "bcde55bd45e094f33eb0cd928234a7ae045e925df67532618d53a193d4649ea3",
+    "mp3Bytes": 1030364,
+    "seconds": 102.97395833333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 55.29475,
+        "label": "Sıfatın isim önündeki çekimi ile sein sonrası çekimsiz kullanımı",
+        "anchors": [
+          "r19-t058-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 55.48475,
+        "end": 102.97395833333333,
+        "label": "Sıfatın isim önündeki çekimi ile sein sonrası çekimsiz kullanımı",
+        "anchors": [
+          "r19-t058-n002",
+          "r19-t058-n003",
+          "r19-t058-n004",
+          "r19-t058-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-060",
+    "planId": "62b8706ff375c08a2813a6f104c8181af6abc7ea910f935d96cfe14a5811c358",
+    "assetId": "e2b18f2b8fd28a1b55958c7e6b1232e586cccfc4d1c3f71c765546c8d335029f",
+    "guideSha256": "0e49c0696cd7747ab2fc30f7937d9afe433c4adaadec3feb7c3b1f130bbba2a5",
+    "mp3Sha256": "048f7825a6ec8ef9410e1052e34a7bcfdd8f9f6550381b1e4b27720f58de0186",
+    "mp3Bytes": 2142524,
+    "seconds": 214.1778333333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 37.91416666666667,
+        "label": "Belirli artikel ve dieser- sonrası zayıf sıfat çekimi",
+        "anchors": [
+          "r19-t060-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 38.104166666666664,
+        "end": 76.81416666666667,
+        "label": "Belirli artikel ve dieser- sonrası zayıf sıfat çekimi",
+        "anchors": [
+          "r19-t060-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 77.00416666666666,
+        "end": 94.84887499999999,
+        "label": "Belirli artikel ve dieser- sonrası zayıf sıfat çekimi",
+        "anchors": [
+          "r19-t060-n003",
+          "r19-t060-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 95.03887499999999,
+        "end": 152.24391666666665,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t060-n005",
+          "r19-t060-n006"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 152.43391666666665,
+        "end": 214.1778333333333,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t060-n006",
+          "r19-t060-n007"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-061",
+    "planId": "fbb97d5a7c5409b10d0ac21a2549bd9c841d02473bd81cf3e962522f9adac080",
+    "assetId": "49bf98adc0cfa75d1a3c06194411e75a4268b2a43b3abed1f7b0d7438346b9a4",
+    "guideSha256": "9f220e0d9a02c5e43e881f99c86641807253426b1aa31980dc0504b6957493b4",
+    "mp3Sha256": "24cb6c156c4f53f045b7a3284d3f9054958028acc233ea90f6b7bdda95fbcc0e",
+    "mp3Bytes": 1952204,
+    "seconds": 195.165375,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 32.27920833333334,
+        "label": "Ein-, iyelik- ve kein- sonrası karışık sıfat çekimi",
+        "anchors": [
+          "r19-t061-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 32.469208333333334,
+        "end": 80.38129166666667,
+        "label": "Ein-, iyelik- ve kein- sonrası karışık sıfat çekimi",
+        "anchors": [
+          "r19-t061-n002",
+          "r19-t061-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 80.57129166666667,
+        "end": 136.4575,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t061-n004",
+          "r19-t061-n005",
+          "r19-t061-n006"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 136.6475,
+        "end": 195.165375,
+        "label": "Örneklerle kullanım",
+        "anchors": [
+          "r19-t061-n006",
+          "r19-t061-n007"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-066",
+    "planId": "a57f0aa62d11b0a3584ba45525babea83f9ba2cd234d2e89e3c91485b87da7f3",
+    "assetId": "a11efd92e7f79a5e3fac9cf8231954c58db4433e6c13d00ca2e083a12af49519",
+    "guideSha256": "9e6702821e7d4199422aa176205c8edd99e5ecf3c888ca34e1e33543024cb94e",
+    "mp3Sha256": "033b7c403e6a27eb911e2ae3ce0239f8894d0f6da14d67e34ef771015d61a1a1",
+    "mp3Bytes": 1351964,
+    "seconds": 135.12441666666666,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 29.056708333333333,
+        "label": "Derece belirten sözcükler: ziemlich, besonders, gar nicht",
+        "anchors": [
+          "r19-t066-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 29.246708333333334,
+        "end": 77.88966666666667,
+        "label": "Derece belirten sözcükler: ziemlich, besonders, gar nicht",
+        "anchors": [
+          "r19-t066-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 78.07966666666667,
+        "end": 135.12441666666666,
+        "label": "Derece belirten sözcükler: ziemlich, besonders, gar nicht",
+        "anchors": [
+          "r19-t066-n003",
+          "r19-t066-n004",
+          "r19-t066-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-077",
+    "planId": "8721d8caaba4d1010822a0b2cf0e7c2346c0eff6a04164350c4e1ccafd633a1e",
+    "assetId": "5077e0f0ca9393056970987fca23bb8fa3888da2ca31a95f2580864e07ebfc58",
+    "guideSha256": "7b152054a71272d12d0f67d7112d6e758d6465bdb10b2517db3f3df4b178e933",
+    "mp3Sha256": "afaffbe7b4c91ce45147bdda8d8fbe66f3337ab0e351125f674e40eb1948e530",
+    "mp3Bytes": 1133324,
+    "seconds": 113.27033333333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 46.75983333333333,
+        "label": "Eşzamanlılık, önce-sonra ve başlangıç eşiği",
+        "anchors": [
+          "r19-t077-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 46.94983333333333,
+        "end": 86.56941666666665,
+        "label": "Eşzamanlılık, önce-sonra ve başlangıç eşiği",
+        "anchors": [
+          "r19-t077-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 86.75941666666665,
+        "end": 113.27033333333333,
+        "label": "Eşzamanlılık, önce-sonra ve başlangıç eşiği",
+        "anchors": [
+          "r19-t077-n003"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-080",
+    "planId": "4f3a2f7d7c9b3b4bce5c10b9bb434f4ed29e12a37bdde819250373ec6e058cd0",
+    "assetId": "394ffc78482e6e2794fe4b2f4b688471ad5aedaa0d8dffd74507586937385c90",
+    "guideSha256": "79a62d55cc06206c4019395e2f513f06c27db11f8c1c3e0ae402f2aac2e30272",
+    "mp3Sha256": "ffa9d28e7449abb59a57ee8d35a20548bd9ec7c5e723bafc8d0afb9f22e80588",
+    "mp3Bytes": 1882124,
+    "seconds": 188.15366666666665,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 33.51708333333333,
+        "label": "Birden fazla fiil: Ersatzinfinitiv, brauchen ve lassen",
+        "anchors": [
+          "r19-t080-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 33.70708333333333,
+        "end": 66.17154166666666,
+        "label": "Birden fazla fiil: Ersatzinfinitiv, brauchen ve lassen",
+        "anchors": [
+          "r19-t080-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 66.36154166666665,
+        "end": 102.71629166666665,
+        "label": "Birden fazla fiil: Ersatzinfinitiv, brauchen ve lassen",
+        "anchors": [
+          "r19-t080-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 102.90629166666665,
+        "end": 131.06016666666665,
+        "label": "Birden fazla fiil: Ersatzinfinitiv, brauchen ve lassen",
+        "anchors": [
+          "r19-t080-n004"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 131.25016666666664,
+        "end": 174.6772083333333,
+        "label": "Birden fazla fiil: Ersatzinfinitiv, brauchen ve lassen",
+        "anchors": [
+          "r19-t080-n005"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 174.8672083333333,
+        "end": 188.15366666666665,
+        "label": "Birden fazla fiil: Ersatzinfinitiv, brauchen ve lassen",
+        "anchors": [
+          "r19-t080-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-084",
+    "planId": "3b9778e6ee89c005990714dd493e1597450488de9e45d1bf860a88272f075805",
+    "assetId": "0d9257d70d30fc3608e307c5ab0bc79bb74a9afb252e9c9c1c2221b3d0bb483b",
+    "guideSha256": "0436c20388640001f66ac415f06a6c8468a25ccd7229d568a493a19506dc8ded",
+    "mp3Sha256": "b200b59adcd467569d1b436a4df7c8f1471b9bf0ee539dc8f32f9c721cbb9c59",
+    "mp3Bytes": 1574684,
+    "seconds": 157.411125,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 27.899625,
+        "label": "Öneriden çıkarıma: modal Konjunktiv II",
+        "anchors": [
+          "r19-t084-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 28.089625,
+        "end": 52.893458333333335,
+        "label": "Öneriden çıkarıma: modal Konjunktiv II",
+        "anchors": [
+          "r19-t084-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 53.08345833333333,
+        "end": 98.55566666666667,
+        "label": "Öneriden çıkarıma: modal Konjunktiv II",
+        "anchors": [
+          "r19-t084-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 98.74566666666666,
+        "end": 157.411125,
+        "label": "Öneriden çıkarıma: modal Konjunktiv II",
+        "anchors": [
+          "r19-t084-n003",
+          "r19-t084-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-086",
+    "planId": "0e2310353da12e53eda06f3617e0141ffa1f0700ceac7c8f3db2ed1bb4063037",
+    "assetId": "3242b1b2ab80b4fb8bd29bf6826e54e574208e8f46cbbb421ebd2c6878666dee",
+    "guideSha256": "7b8b912919e31f26799fbaa6c08c4dc1aedcde13986330227ac7d9f225650aa6",
+    "mp3Sha256": "162150eda824929efe6ad484417aad222fe259d33056480f1a43317c48253003",
+    "mp3Bytes": 2840204,
+    "seconds": 283.95033333333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 27.919,
+        "label": "Gerçekliğe mesafe koyan karşılaştırma: als ob ve als",
+        "anchors": [
+          "r19-t086-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 28.109,
+        "end": 58.574416666666664,
+        "label": "Gerçekliğe mesafe koyan karşılaştırma: als ob ve als",
+        "anchors": [
+          "r19-t086-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 58.76441666666666,
+        "end": 88.27808333333333,
+        "label": "Gerçekliğe mesafe koyan karşılaştırma: als ob ve als",
+        "anchors": [
+          "r19-t086-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 88.46808333333333,
+        "end": 121.87049999999999,
+        "label": "Gerçekliğe mesafe koyan karşılaştırma: als ob ve als",
+        "anchors": [
+          "r19-t086-n004"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 122.06049999999999,
+        "end": 176.66049999999998,
+        "label": "Gerçekliğe mesafe koyan karşılaştırma: als ob ve als",
+        "anchors": [
+          "r19-t086-n005"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 176.85049999999998,
+        "end": 214.51774999999998,
+        "label": "Gerçekliğe mesafe koyan karşılaştırma: als ob ve als",
+        "anchors": [
+          "r19-t086-n005",
+          "r19-t086-n006"
+        ]
+      },
+      {
+        "index": 6,
+        "start": 214.70774999999998,
+        "end": 257.7455,
+        "label": "Gerçekliğe mesafe koyan karşılaştırma: als ob ve als",
+        "anchors": [
+          "r19-t086-n007",
+          "r19-t086-n008"
+        ]
+      },
+      {
+        "index": 7,
+        "start": 257.9355,
+        "end": 283.95033333333333,
+        "label": "Gerçekliğe mesafe koyan karşılaştırma: als ob ve als",
+        "anchors": [
+          "r19-t086-n009",
+          "r19-t086-n010"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-087",
+    "planId": "83a1472489592ca53087dc71127b790e1502a75eb52a107977227f1dc4233eab",
+    "assetId": "15919fcd5ce49e4de3fe57889cb0f9be6ecd95958af46735ca72970a911fb361",
+    "guideSha256": "73ea89e8286e869d5919f7a709bc74bf5121ea3abaf2959539ece72a221df5d1",
+    "mp3Sha256": "a96e7d12bff6222250a420a7b7b3cb83c43c407c566144333f2a56e5065fee2f",
+    "mp3Bytes": 1462364,
+    "seconds": 146.17029166666666,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 26.732583333333334,
+        "label": "Anlatının bakış noktası ve sonradan yapılacak iş",
+        "anchors": [
+          "r19-t087-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 26.922583333333336,
+        "end": 54.167,
+        "label": "Anlatının bakış noktası ve sonradan yapılacak iş",
+        "anchors": [
+          "r19-t087-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 54.357,
+        "end": 101.94262499999999,
+        "label": "Anlatının bakış noktası ve sonradan yapılacak iş",
+        "anchors": [
+          "r19-t087-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 102.13262499999999,
+        "end": 146.17029166666666,
+        "label": "Anlatının bakış noktası ve sonradan yapılacak iş",
+        "anchors": [
+          "r19-t087-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-089",
+    "planId": "13e09af268026d6b5860dd1e808397e26d65efc7593e11f35648097e2d481f3c",
+    "assetId": "a51fcf73d4e38fc9bda4843100d2a419ad56cbe1e4d864053f180fd0cddcc9f8",
+    "guideSha256": "dc0e965f4a76af38d6488e4aa6bb083e09a5a5d3ee2a0a2c1eca46d0e222cad8",
+    "mp3Sha256": "ec130b8a2b662daea31b5ac12ee8bf4dd71969958c37d613f17cd6bf9dd10b7b",
+    "mp3Bytes": 2167724,
+    "seconds": 216.70420833333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 28.073125,
+        "label": "Bağlayıcıyla birlikte cümlenin sırasını kurmak",
+        "anchors": [
+          "r19-t089-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 28.263125000000002,
+        "end": 63.67433333333334,
+        "label": "Bağlayıcıyla birlikte cümlenin sırasını kurmak",
+        "anchors": [
+          "r19-t089-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 63.864333333333335,
+        "end": 88.52612500000001,
+        "label": "Bağlayıcıyla birlikte cümlenin sırasını kurmak",
+        "anchors": [
+          "r19-t089-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 88.716125,
+        "end": 129.69695833333333,
+        "label": "Bağlayıcıyla birlikte cümlenin sırasını kurmak",
+        "anchors": [
+          "r19-t089-n004"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 129.88695833333333,
+        "end": 177.291875,
+        "label": "Bağlayıcıyla birlikte cümlenin sırasını kurmak",
+        "anchors": [
+          "r19-t089-n005"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 177.481875,
+        "end": 216.70420833333333,
+        "label": "Bağlayıcıyla birlikte cümlenin sırasını kurmak",
+        "anchors": [
+          "r19-t089-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-093",
+    "planId": "8e7b55d7c057fa7fb6184085c2ed417d3b57450b1beeac19c2fd57a178f37d02",
+    "assetId": "047c81bb94a56e0bde9ef20a8c1e3f0efa75f28b34a159513259b3cb07fbea07",
+    "guideSha256": "d172cf8ffcfd9afae07e5e5f7579926e56ff6e34bea5aa90b3e9f3b10dbf7d0c",
+    "mp3Sha256": "be69edb74106302b39a9c1789e889cfcae41f07802ec7a0fe60d094c2c47175e",
+    "mp3Bytes": 4004204,
+    "seconds": 400.3669166666666,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 34.253083333333336,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 34.443083333333334,
+        "end": 62.5225,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 62.7125,
+        "end": 98.16741666666667,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 98.35741666666667,
+        "end": 138.36191666666667,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n004"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 138.55191666666667,
+        "end": 180.93316666666666,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n005"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 181.12316666666666,
+        "end": 225.31070833333334,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n006"
+        ]
+      },
+      {
+        "index": 6,
+        "start": 225.50070833333334,
+        "end": 271.484625,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n006"
+        ]
+      },
+      {
+        "index": 7,
+        "start": 271.674625,
+        "end": 295.34975,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n006",
+          "r19-t093-n007"
+        ]
+      },
+      {
+        "index": 8,
+        "start": 295.53974999999997,
+        "end": 333.40962499999995,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n008"
+        ]
+      },
+      {
+        "index": 9,
+        "start": 333.59962499999995,
+        "end": 359.4507916666666,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n009"
+        ]
+      },
+      {
+        "index": 10,
+        "start": 359.6407916666666,
+        "end": 400.3669166666666,
+        "label": "Bir olayın zamanı: als, wenn, bevor, nachdem ve während",
+        "anchors": [
+          "r19-t093-n010"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-094",
+    "planId": "8658e680276e5dd510dd29b0702ec258b073b444a6397019b01121dccad67288",
+    "assetId": "48f6ecd19cef7eb4ecdb3df575610e6ba772e102ad483d90fd4cd7f5a46ac4ff",
+    "guideSha256": "e7a8e69bd18de1028821f58bfca4f27a8fec16e5268d74debe15770414818ce2",
+    "mp3Sha256": "9df2310cab382a6f288e512dcdfe76507a4cca76e60f6abd765b8df88088a040",
+    "mp3Bytes": 4046444,
+    "seconds": 404.59170833333326,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 46.72054166666667,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 46.91054166666667,
+        "end": 72.617625,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 72.807625,
+        "end": 125.95658333333333,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 126.14658333333333,
+        "end": 144.0445,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n003"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 144.2345,
+        "end": 179.27116666666666,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n004"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 179.46116666666666,
+        "end": 206.10916666666665,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n005"
+        ]
+      },
+      {
+        "index": 6,
+        "start": 206.29916666666665,
+        "end": 254.14825,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n006"
+        ]
+      },
+      {
+        "index": 7,
+        "start": 254.33825,
+        "end": 304.08191666666664,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n006"
+        ]
+      },
+      {
+        "index": 8,
+        "start": 304.27191666666664,
+        "end": 341.00654166666664,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n006"
+        ]
+      },
+      {
+        "index": 9,
+        "start": 341.19654166666663,
+        "end": 356.8735833333333,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n007"
+        ]
+      },
+      {
+        "index": 10,
+        "start": 357.06358333333327,
+        "end": 404.59170833333326,
+        "label": "Amaç, yöntem ve sonuç",
+        "anchors": [
+          "r19-t094-n008"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-105",
+    "planId": "5491f4f4dca5eb79ff872dba6db7177237df4ed732e7729e6006fd5ce4e4e68b",
+    "assetId": "0bde2cc522daeb7f31f409c4301fb04098475558ec700e19115d473ae37dc413",
+    "guideSha256": "3b47602494162d874274444491fdea5450fd9fd962f6725c57e144e789b0c3c9",
+    "mp3Sha256": "b5f1a32c7d8b539f29ed882f8fe091233a49fd728d856ccd75a7e310d725c282",
+    "mp3Bytes": 2524124,
+    "seconds": 252.3396666666667,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 37.127,
+        "label": "Mastarda aktif, pasif ve önceki olay",
+        "anchors": [
+          "r19-t105-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 37.317,
+        "end": 84.96475000000001,
+        "label": "Mastarda aktif, pasif ve önceki olay",
+        "anchors": [
+          "r19-t105-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 85.15475,
+        "end": 115.586375,
+        "label": "Mastarda aktif, pasif ve önceki olay",
+        "anchors": [
+          "r19-t105-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 115.776375,
+        "end": 149.37508333333335,
+        "label": "Mastarda aktif, pasif ve önceki olay",
+        "anchors": [
+          "r19-t105-n004"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 149.56508333333335,
+        "end": 177.00070833333336,
+        "label": "Mastarda aktif, pasif ve önceki olay",
+        "anchors": [
+          "r19-t105-n005"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 177.19070833333336,
+        "end": 232.81475000000003,
+        "label": "Mastarda aktif, pasif ve önceki olay",
+        "anchors": [
+          "r19-t105-n006"
+        ]
+      },
+      {
+        "index": 6,
+        "start": 233.00475000000003,
+        "end": 252.3396666666667,
+        "label": "Mastarda aktif, pasif ve önceki olay",
+        "anchors": [
+          "r19-t105-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-110",
+    "planId": "adb7cb4312ae42fbd0fd5f2f9fb411c9f33fb5298b0e7d9aa4151709f3b9a73a",
+    "assetId": "defdf72fd7f253676d49ac569eeb441f528b635c08dc73786ea160a2dfad4863",
+    "guideSha256": "c81808bf04f9ee786d18bbfe3b361c26ec1ac0144cb1a3451cca41f5d93b6b99",
+    "mp3Sha256": "941971029724fd8ac7df8634144d8e7122bf0d1472f7e600d0146c7ff297b3e2",
+    "mp3Bytes": 1701164,
+    "seconds": 170.04666666666668,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 31.961,
+        "label": "Dativ, edatlı tamamlayıcı ve öznesiz pasif",
+        "anchors": [
+          "r19-t110-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 32.150999999999996,
+        "end": 60.73941666666666,
+        "label": "Dativ, edatlı tamamlayıcı ve öznesiz pasif",
+        "anchors": [
+          "r19-t110-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 60.92941666666666,
+        "end": 97.04508333333334,
+        "label": "Dativ, edatlı tamamlayıcı ve öznesiz pasif",
+        "anchors": [
+          "r19-t110-n003"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 97.23508333333334,
+        "end": 125.63233333333334,
+        "label": "Dativ, edatlı tamamlayıcı ve öznesiz pasif",
+        "anchors": [
+          "r19-t110-n004"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 125.82233333333333,
+        "end": 170.04666666666668,
+        "label": "Dativ, edatlı tamamlayıcı ve öznesiz pasif",
+        "anchors": [
+          "r19-t110-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-113",
+    "planId": "99920f2da4799228bd6979852f5964d9a6baa66bc7f269e09efd568e18c909f8",
+    "assetId": "c7f8bb063363e365355da500c1ec0ce3bdc1614ab89094d028cdb621ce12d0da",
+    "guideSha256": "e85c277b829d3ef162bc35447fcb3b539cb9d5863b8e6eaf4c2ae73e7ec6626b",
+    "mp3Sha256": "5b1d11813448252c308b14be9d43c879410a01db8b830ec7f99208fd15cff5a0",
+    "mp3Bytes": 2068844,
+    "seconds": 206.80945833333334,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 31.535291666666666,
+        "label": "Alıcıyı öne çıkarmak ve yapılabilirliği anlatmak",
+        "anchors": [
+          "r19-t113-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 31.725291666666667,
+        "end": 81.269,
+        "label": "Alıcıyı öne çıkarmak ve yapılabilirliği anlatmak",
+        "anchors": [
+          "r19-t113-n002",
+          "r19-t113-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 81.459,
+        "end": 110.98425,
+        "label": "Alıcıyı öne çıkarmak ve yapılabilirliği anlatmak",
+        "anchors": [
+          "r19-t113-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 111.17425,
+        "end": 169.79154166666666,
+        "label": "Alıcıyı öne çıkarmak ve yapılabilirliği anlatmak",
+        "anchors": [
+          "r19-t113-n005"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 169.98154166666666,
+        "end": 206.80945833333334,
+        "label": "Alıcıyı öne çıkarmak ve yapılabilirliği anlatmak",
+        "anchors": [
+          "r19-t113-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-115",
+    "planId": "29a1150ee3d36c4484b0e702704497c13e83ef0e84c4444e1617da2c704a15a2",
+    "assetId": "26a72aac526565e3163f3f811331d8eb0e05311bf6c21166dc9dff884d589d2b",
+    "guideSha256": "b3f4fe07af72407c3a6feceb81e48214edbf11bcc83c18027ed9989d95734c32",
+    "mp3Sha256": "80a8739f27e8197656ad315bba4b31d4534c9188f53d3c2551c83e4597f73b7a",
+    "mp3Bytes": 1847324,
+    "seconds": 184.66925,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 34.18429166666667,
+        "label": "Fiilden isme geçerek anlatımı yoğunlaştırmak",
+        "anchors": [
+          "r19-t115-n001",
+          "r19-t115-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 34.374291666666664,
+        "end": 77.1185,
+        "label": "Fiilden isme geçerek anlatımı yoğunlaştırmak",
+        "anchors": [
+          "r19-t115-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 77.3085,
+        "end": 109.33879166666665,
+        "label": "Fiilden isme geçerek anlatımı yoğunlaştırmak",
+        "anchors": [
+          "r19-t115-n004",
+          "r19-t115-n005"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 109.52879166666665,
+        "end": 161.3415,
+        "label": "Fiilden isme geçerek anlatımı yoğunlaştırmak",
+        "anchors": [
+          "r19-t115-n006"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 161.5315,
+        "end": 184.66925,
+        "label": "Fiilden isme geçerek anlatımı yoğunlaştırmak",
+        "anchors": [
+          "r19-t115-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-119",
+    "planId": "2b9d474c81ae04cda395a05b9982415f5fd86d1c524288c6825db5946e2dc4e2",
+    "assetId": "d882a1713afdefcf860c52ef2170603716a2c724b24671d188828846b6959481",
+    "guideSha256": "bf6679b00f3982ad1796a00286bbfe33decbeb5068aede57b4cec1218e8b2e3f",
+    "mp3Sha256": "4c6f6a9be762a22b7353c9cf7c9d69fbd7b6c6b32e072157cd829a49c02ac18f",
+    "mp3Bytes": 1614524,
+    "seconds": 161.37870833333335,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 54.34158333333333,
+        "label": "Sıfat türeten ekler ve anlam ipuçları",
+        "anchors": [
+          "r19-t119-n001",
+          "r19-t119-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 54.53158333333333,
+        "end": 89.39204166666667,
+        "label": "Sıfat türeten ekler ve anlam ipuçları",
+        "anchors": [
+          "r19-t119-n003",
+          "r19-t119-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 89.58204166666667,
+        "end": 147.46725,
+        "label": "Sıfat türeten ekler ve anlam ipuçları",
+        "anchors": [
+          "r19-t119-n005"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 147.65725,
+        "end": 161.37870833333335,
+        "label": "Sıfat türeten ekler ve anlam ipuçları",
+        "anchors": [
+          "r19-t119-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-121",
+    "planId": "43d8565c0350efe0e6f705db44f2a6394ec56e60f046bcf7b3735b16d7861648",
+    "assetId": "5a3eba1f169f4671c1dedf9a53f4d62870768aa39c88b7dcc5151c702cf381ea",
+    "guideSha256": "5e41be0c51598af67276e422b1e5d16a2b816715f604ba5140bc4df06364eabc",
+    "mp3Sha256": "34313a28fd5a2fd1102eb800b9e8118c2780633673e5c74b3268e7ec6f6dd475",
+    "mp3Bytes": 1276844,
+    "seconds": 127.61849999999998,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 29.49320833333333,
+        "label": "Bileşik sözcükler ve ayrılabilen fiilden isim çiftleri",
+        "anchors": [
+          "r19-t121-n001",
+          "r19-t121-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 29.683208333333333,
+        "end": 75.08408333333333,
+        "label": "Bileşik sözcükler ve ayrılabilen fiilden isim çiftleri",
+        "anchors": [
+          "r19-t121-n003",
+          "r19-t121-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 75.27408333333332,
+        "end": 127.61849999999998,
+        "label": "Bileşik sözcükler ve ayrılabilen fiilden isim çiftleri",
+        "anchors": [
+          "r19-t121-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-122",
+    "planId": "0994e93528dfff69c9d97b09fcc8398a29b3db4ee131783d01bb313f084bbb64",
+    "assetId": "0d1eb94cc9ffb2402ea1e22deff71de3500c3247465b7f41cbfaaaba11026889",
+    "guideSha256": "ff129019c671f5efa1025c078bc4552cccc53e093d2bafd87a331e903bff4f7e",
+    "mp3Sha256": "8d4f4dd98e19dd5ab9673ccb4cee3106c1aa885f52f09ef3f9d5fd76b7222801",
+    "mp3Bytes": 1183004,
+    "seconds": 118.2445,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 46.747083333333336,
+        "label": "Sözcüklerin nasıl türediğini anlamak",
+        "anchors": [
+          "r19-t122-n001",
+          "r19-t122-n002",
+          "r19-t122-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 46.937083333333334,
+        "end": 70.33329166666667,
+        "label": "Sözcüklerin nasıl türediğini anlamak",
+        "anchors": [
+          "r19-t122-n004",
+          "r19-t122-n005"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 70.52329166666667,
+        "end": 118.2445,
+        "label": "Sözcüklerin nasıl türediğini anlamak",
+        "anchors": [
+          "r19-t122-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-126",
+    "planId": "1779ec3247d5b3f9e1cc099d224a14edf2c78a8e17184cff1172d43568bfebdf",
+    "assetId": "4ad9ad5ffd28d937028611b5a8e18ae5e9c187c338bca27847045d67cc28b783",
+    "guideSha256": "38f6ef19f6bde5bed4a7ec387b3cda6ae17dd47a2cbe55dc948ba8a0d598ba07",
+    "mp3Sha256": "5bc3bf9f07680f3a4b88122d90e7399028521cf0da7efe075da665bffbeb97b8",
+    "mp3Bytes": 774524,
+    "seconds": 77.38933333333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 52.3545,
+        "label": "Dilbilgisi, yorumlama ve yayınlar",
+        "anchors": [
+          "r19-t126-n001",
+          "r19-t126-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 52.5445,
+        "end": 77.38933333333333,
+        "label": "Dilbilgisi, yorumlama ve yayınlar",
+        "anchors": [
+          "r19-t126-n003",
+          "r19-t126-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-128",
+    "planId": "154740e52b4608f702bb8017df34bd994b27f3150e9c3d3b09b5bb209c90d60b",
+    "assetId": "0ca54674da6ac19f0e8ad75e1a6384f751b98f14387d91e909fa46a59c5a73e8",
+    "guideSha256": "6fbbc8c5f3ced676ce0b6b73dd0f4178c3b16d54a4dad8856c04408086c4d283",
+    "mp3Sha256": "061dc6ed672b7e6267d2382f09bec0536fc2bfb6640b635d566935d826d1d71f",
+    "mp3Bytes": 1471724,
+    "seconds": 147.09733333333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 31.638416666666668,
+        "label": "Yazı amacı, alıcı ve üslup seçimi",
+        "anchors": [
+          "r19-t128-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 31.82841666666667,
+        "end": 58.87754166666667,
+        "label": "Yazı amacı, alıcı ve üslup seçimi",
+        "anchors": [
+          "r19-t128-n002"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 59.06754166666667,
+        "end": 93.61116666666666,
+        "label": "Yazı amacı, alıcı ve üslup seçimi",
+        "anchors": [
+          "r19-t128-n003",
+          "r19-t128-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 93.80116666666666,
+        "end": 147.09733333333332,
+        "label": "Yazı amacı, alıcı ve üslup seçimi",
+        "anchors": [
+          "r19-t128-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-129",
+    "planId": "3ac1e4fad9de16fc6a2d88b2222f1038ffda6dd634212d5b2c0976be54f9e680",
+    "assetId": "fc3591da8c0e08ff3e6be433119f029ad30d40286b28f25f4995c77821af6b29",
+    "guideSha256": "6dc68e1c6d49e823770045551b7b6e070851cda0712db01893e5961b6ad34e21",
+    "mp3Sha256": "e879fab3ee9318c2057bf9cd8258108d44c75250fdc1fe1b7aa58ebd306e5006",
+    "mp3Bytes": 3176204,
+    "seconds": 317.5535,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 51.38695833333333,
+        "label": "B2 düzeyinde düşünceleri yazıya dökmek",
+        "anchors": [
+          "r19-t129-n001",
+          "r19-t129-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 51.57695833333333,
+        "end": 93.260875,
+        "label": "B2 düzeyinde düşünceleri yazıya dökmek",
+        "anchors": [
+          "r19-t129-n003",
+          "r19-t129-n004",
+          "r19-t129-n005"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 93.450875,
+        "end": 139.13825,
+        "label": "B2 düzeyinde düşünceleri yazıya dökmek",
+        "anchors": [
+          "r19-t129-n006"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 139.32825,
+        "end": 183.06141666666667,
+        "label": "B2 düzeyinde düşünceleri yazıya dökmek",
+        "anchors": [
+          "r19-t129-n006"
+        ]
+      },
+      {
+        "index": 4,
+        "start": 183.25141666666667,
+        "end": 226.710875,
+        "label": "B2 düzeyinde düşünceleri yazıya dökmek",
+        "anchors": [
+          "r19-t129-n006"
+        ]
+      },
+      {
+        "index": 5,
+        "start": 226.90087499999998,
+        "end": 272.47295833333334,
+        "label": "B2 düzeyinde düşünceleri yazıya dökmek",
+        "anchors": [
+          "r19-t129-n006"
+        ]
+      },
+      {
+        "index": 6,
+        "start": 272.66295833333334,
+        "end": 317.5535,
+        "label": "B2 düzeyinde düşünceleri yazıya dökmek",
+        "anchors": [
+          "r19-t129-n006"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-133",
+    "planId": "f11731256fae65de083df926347a7050619e004a3624754413f538df7bac933a",
+    "assetId": "802ef24a0d9d3ae4b481c96bd7299799b7b16475c2cadfe74ef9c934c9e6697a",
+    "guideSha256": "613dc8178de3e56a533d266783a09d2e91767e53edd4c91d6053265be1a37603",
+    "mp3Sha256": "4e5d223efbc22ab4c710ac1b7588cf71d8814a5adc158baf390a45230219c8c0",
+    "mp3Bytes": 1501004,
+    "seconds": 150.04195833333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 52.792375,
+        "label": "Düğün daveti ve aile ilişkileri",
+        "anchors": [
+          "r19-t133-n001",
+          "r19-t133-n002",
+          "r19-t133-n003",
+          "r19-t133-n004",
+          "r19-t133-n005",
+          "r19-t133-n006",
+          "r19-t133-n007"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 52.982375,
+        "end": 104.11745833333333,
+        "label": "Türkçesi",
+        "anchors": [
+          "r19-t133-n008",
+          "r19-t133-n009",
+          "r19-t133-n010"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 104.30745833333333,
+        "end": 150.04195833333333,
+        "label": "Türkçesi",
+        "anchors": [
+          "r19-t133-n011",
+          "r19-t133-n012"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-135",
+    "planId": "a9c7af172d00e23f6f51d339e2f8d5655c87d6bdecad17bd8929d9c0a5200dc5",
+    "assetId": "4a3f5abfacd84dd4c4fe745cc1b0e51fea908b4d827cec94c417df2b0a1ec8fa",
+    "guideSha256": "c46f2968e28bd40ba07b6d9a5a70c096f68ac4209d40b71db052bae08c3906ce",
+    "mp3Sha256": "9bb45d10924a692d01bf64082e750fdd3fda8b31e8c01573cad3c01a9f4d521b",
+    "mp3Bytes": 1219724,
+    "seconds": 121.91170833333332,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 38.505833333333335,
+        "label": "Fotoğraf akşamı için davete yanıt",
+        "anchors": [
+          "r19-t135-n001",
+          "r19-t135-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 38.69583333333333,
+        "end": 87.94274999999999,
+        "label": "Fotoğraf akşamı için davete yanıt",
+        "anchors": [
+          "r19-t135-n003",
+          "r19-t135-n004",
+          "r19-t135-n005",
+          "r19-t135-n006",
+          "r19-t135-n007",
+          "r19-t135-n008"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 88.13274999999999,
+        "end": 121.91170833333332,
+        "label": "Türkçesi",
+        "anchors": [
+          "r19-t135-n009",
+          "r19-t135-n010",
+          "r19-t135-n011"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-137",
+    "planId": "bfdf553e42b67e7dcc5fe71c70ff3f653754e1d13377b306abef05a9b7da9b2d",
+    "assetId": "02baa6487d4ed35435c866d470cbb663b57ea72cec4a48cb61c74b41015507a4",
+    "guideSha256": "3624f71160d50def5a98fc00df80ce38f6406cb74bb484142efa777812f7a31a",
+    "mp3Sha256": "608a20eda19fe1065a74db4b7296a7a475a21dd752d6ade127d85304a1cb66f6",
+    "mp3Bytes": 1423004,
+    "seconds": 142.24458333333334,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 22.919541666666667,
+        "label": "Bir deneyimi rapor etme ve değerlendirme",
+        "anchors": [
+          "r19-t137-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 23.10954166666667,
+        "end": 59.554125,
+        "label": "Bir deneyimi rapor etme ve değerlendirme",
+        "anchors": [
+          "r19-t137-n002",
+          "r19-t137-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 59.744125,
+        "end": 109.11829166666666,
+        "label": "Bir deneyimi rapor etme ve değerlendirme",
+        "anchors": [
+          "r19-t137-n004"
+        ]
+      },
+      {
+        "index": 3,
+        "start": 109.30829166666666,
+        "end": 142.24458333333334,
+        "label": "Bir deneyimi rapor etme ve değerlendirme",
+        "anchors": [
+          "r19-t137-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-143",
+    "planId": "a024cce3d521c2e4acfd80096cf77e713a6ab1886f1ed4c6b930555ae661d6d7",
+    "assetId": "5fa7fa75fbfcc69b44ac887bbc4c9fcb0c005cb15428165cbe39a2db69636609",
+    "guideSha256": "6548569892f7e2d0ed270ec38f4f538dc4a9ff5c268e36f73e1e033d0a0f7174",
+    "mp3Sha256": "0b36fb50800e289574a5bd969b3e45d24cdc5b4a7ac619427f9c03394b9e87be",
+    "mp3Bytes": 1083884,
+    "seconds": 108.33574999999999,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 36.42933333333333,
+        "label": "B2 yazıda anlam, üslup ve görevle uyum",
+        "anchors": [
+          "r19-t143-n001",
+          "r19-t143-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 36.61933333333333,
+        "end": 66.44458333333333,
+        "label": "B2 yazıda anlam, üslup ve görevle uyum",
+        "anchors": [
+          "r19-t143-n003",
+          "r19-t143-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 66.63458333333332,
+        "end": 108.33574999999999,
+        "label": "B2 yazıda anlam, üslup ve görevle uyum",
+        "anchors": [
+          "r19-t143-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-145",
+    "planId": "499531b2c0cff5c64445c2600b9b4991bc47a9bc71468a497a138fa12b3b0f6c",
+    "assetId": "61a0801b1ed5013aa49933745fc23b71dc944068d6fa1a9a3ecc14a11c3bb61b",
+    "guideSha256": "aebe0338a7b74ec50a60b2f6a06bdfb9ddd43b7b27744c7d497d4612359b28b1",
+    "mp3Sha256": "0c8ce8bce45fa0d992b1cefa0caeb80334d9a5cd434e15cd8e5b57accdf0a0cc",
+    "mp3Bytes": 805964,
+    "seconds": 80.525375,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 43.214416666666665,
+        "label": "Ders, zaman ve anlatımı bağlayan sözcükler",
+        "anchors": [
+          "r19-t145-n001",
+          "r19-t145-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 43.40441666666666,
+        "end": 80.525375,
+        "label": "Ders, zaman ve anlatımı bağlayan sözcükler",
+        "anchors": [
+          "r19-t145-n003",
+          "r19-t145-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-146",
+    "planId": "64bcc83385b86cb327660ffc8215275164e4d01b7632257c62d1cedc2931d67d",
+    "assetId": "26f69b82eb10e340062cdeb72bf55001d29d9ba4065f864da17dae400a013074",
+    "guideSha256": "2e7a5de25f7218cfbbc0305e4d7ddc18d751aca825f3b5c8863f9fc7708fa46b",
+    "mp3Sha256": "255ffa8a2eb91c1b47230fb346b2eade6f6e55bf6eb155df240040189ecf7a4f",
+    "mp3Bytes": 982364,
+    "seconds": 98.167,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 54.479625,
+        "label": "Kurs, gelişim ve konaklama",
+        "anchors": [
+          "r19-t146-n001",
+          "r19-t146-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 54.669624999999996,
+        "end": 98.167,
+        "label": "Kurs, gelişim ve konaklama",
+        "anchors": [
+          "r19-t146-n003",
+          "r19-t146-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-147",
+    "planId": "1b14ac4134b8f17a8f257f73a4ab1e46873da15d2567bb7b1fb6b9428411b394",
+    "assetId": "b376f87dffc0e573ae9361ad483cfcbe33341ab41c44c3571a0e880b410aaf51",
+    "guideSha256": "6b43e2296e89c0f91956216f23cbaeeadaf8c5936dbe7f10704fcc3e22263225",
+    "mp3Sha256": "2782a58c3bcd537d6af5f52ef4df3217f13edb7d1cd963b0c8565ffcc7d067a6",
+    "mp3Bytes": 826364,
+    "seconds": 82.570625,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 57.19529166666667,
+        "label": "Ürün, beklenti ve duygu",
+        "anchors": [
+          "r19-t147-n001",
+          "r19-t147-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 57.38529166666667,
+        "end": 82.570625,
+        "label": "Ürün, beklenti ve duygu",
+        "anchors": [
+          "r19-t147-n003"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-154",
+    "planId": "ff1f7ee0c51f2e283e5e492cfd9f0ad19668f3c7c11d9af77f465b55588045a4",
+    "assetId": "3ecfa2266ec143e4e9a545ca31ec2ef3d5e79d32248040e0a2643935d1ff9724",
+    "guideSha256": "086ae7f55f1420858ab0aa436b63c04074fb0e2750095bffad31fe112f04abb1",
+    "mp3Sha256": "3bf20b6dccc9dee686307dfe450b18abf93758203203acd7d8a50b08a14aa718",
+    "mp3Bytes": 838844,
+    "seconds": 83.82729166666667,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 54.31970833333333,
+        "label": "Sözlü sınavın bölümleri ve konuşma becerileri",
+        "anchors": [
+          "r19-t154-n001",
+          "r19-t154-n002",
+          "r19-t154-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 54.50970833333333,
+        "end": 83.82729166666667,
+        "label": "Sözlü sınavın bölümleri ve konuşma becerileri",
+        "anchors": [
+          "r19-t154-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-156",
+    "planId": "489ad76631b694306dcb92da4da950e15938fde0939de819d3269a08694a3d36",
+    "assetId": "f4a37027c3199984edb172d0ccd8ecf3229b712b677f2a220e557eff80c2d24b",
+    "guideSha256": "130c5b6b64be6aa76e6f74dc4e7ea24eac8ef0888f95e7bca5d4f1d3e9034d50",
+    "mp3Sha256": "66277a1e9a548d75502b62a6a588fda42c9c1d3aab33846e5c93c2f012708451",
+    "mp3Bytes": 263324,
+    "seconds": 26.260083333333334,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 26.260083333333334,
+        "label": "abhängen von + Dativ ve davon",
+        "anchors": [
+          "r19-t156-n001",
+          "r19-t156-n002",
+          "r19-t156-n003"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-157",
+    "planId": "22f4ebc9213cd87b2b070c656da444edb7d695f93cdf225f8d19922da053eeeb",
+    "assetId": "2300d4d206dc156df7f90a20b1f43420229606f2f8fa99b5f732e99ec20e00e1",
+    "guideSha256": "5b476220c4befe89492840db44ea67bc4ec0789693fd8bb7d510fcd4b17eb3b2",
+    "mp3Sha256": "5b7f81c01ffad4279bc11f5f6d0f8f17bd83c161c17acadaa0a877ab61d4d953",
+    "mp3Bytes": 664124,
+    "seconds": 66.33825,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 50.867916666666666,
+        "label": "dringen auf / bestehen auf ve yardımcı fiil",
+        "anchors": [
+          "r19-t157-n001",
+          "r19-t157-n002",
+          "r19-t157-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 51.057916666666664,
+        "end": 66.33825,
+        "label": "dringen auf / bestehen auf ve yardımcı fiil",
+        "anchors": [
+          "r19-t157-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-163",
+    "planId": "3d5078ccc5210d961288842721cab7df83f8801536df035a14138169e958a514",
+    "assetId": "17d548b2bb823951d150b143458026856ddaaf6b3de50a46b72ac35320bf20c0",
+    "guideSha256": "c3f8ec2d0d1cb3c1b6348f1b72609cabddaf19c3a080b851a144d4fd5965f819",
+    "mp3Sha256": "689a6b35e1ae8bec2eacf087fbb83b74dc6a1b3a95afce1b3d5778fab6c56765",
+    "mp3Bytes": 965084,
+    "seconds": 96.43441666666666,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 40.820708333333336,
+        "label": "Fiille birlikte kullanılan edatlar ve hâller",
+        "anchors": [
+          "r19-t163-n001"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 41.01070833333333,
+        "end": 71.5335,
+        "label": "Fiille birlikte kullanılan edatlar ve hâller",
+        "anchors": [
+          "r19-t163-n002",
+          "r19-t163-n003"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 71.7235,
+        "end": 96.43441666666666,
+        "label": "Fiille birlikte kullanılan edatlar ve hâller",
+        "anchors": [
+          "r19-t163-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-171",
+    "planId": "b1402c2136ac40603be73e08cd511ef483780ac39ef0d1f9676a1eee2ed271eb",
+    "assetId": "054c5d9bce32b34b44f6ca79dab715e0d3083eba6b9c44c5206ed7b75320c07d",
+    "guideSha256": "074556b632e419347f8f06a9f44df11b778b19c9c21a9d9d6225fa982731d073",
+    "mp3Sha256": "162884a5da97bc6d237c45fa3dde8b7f1605b15fdbb69255e7b040666d19e512",
+    "mp3Bytes": 697724,
+    "seconds": 69.70712499999999,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 43.808166666666665,
+        "label": "Fiillerin istediği hâller ve dönüşlü zamirler",
+        "anchors": [
+          "r19-t171-n001",
+          "r19-t171-n002",
+          "r19-t171-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 43.99816666666666,
+        "end": 69.70712499999999,
+        "label": "Fiillerin istediği hâller ve dönüşlü zamirler",
+        "anchors": [
+          "r19-t171-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-174",
+    "planId": "734e104b64a865e890fab87dc0b47650fb78313abeecf244ab33d6b6a160806d",
+    "assetId": "0cd16544c62f6378e5562595165a29cee174ac143596406c279d09ac327bde7a",
+    "guideSha256": "c798bb04a48bcf08dd3e752d2de231cc44b182910c656436ceff6f4eacc21752",
+    "mp3Sha256": "07282b91dd5c7d5fc1b4af75b6c1754578375c9f46f26e2ed16dc7782f55aa7c",
+    "mp3Bytes": 1015964,
+    "seconds": 101.523125,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 61.632625,
+        "label": "İsim + edat kalıpları: hâl ve anlam ilişkisi",
+        "anchors": [
+          "r19-t174-n001",
+          "r19-t174-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 61.822624999999995,
+        "end": 101.523125,
+        "label": "İsim + edat kalıpları: hâl ve anlam ilişkisi",
+        "anchors": [
+          "r19-t174-n003",
+          "r19-t174-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-177",
+    "planId": "02da1f4fc122852ca2ad861af1b80bb291d225fff3149a37abbdf66fabe4d203",
+    "assetId": "0742583cb67fa4c90df4b84ac8a9a82b93cc63a016012de972693b7bdbbe23a8",
+    "guideSha256": "7bf680dddabb3fd09e2f2118bcd86c91d233f1322eecc921e7c8b97cac67e56e",
+    "mp3Sha256": "a52b0322db69190d7f2e82b66aa23a6c490c78ba6a3c85d18c6a55b9ebfe086f",
+    "mp3Bytes": 981164,
+    "seconds": 98.05262499999999,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 35.900375,
+        "label": "Kişisel bilgiler: form alanları ve kendini tanıtma",
+        "anchors": [
+          "r19-t177-n001",
+          "r19-t177-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 36.090374999999995,
+        "end": 65.65329166666666,
+        "label": "Kişisel bilgiler: form alanları ve kendini tanıtma",
+        "anchors": [
+          "r19-t177-n003",
+          "r19-t177-n004"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 65.84329166666666,
+        "end": 98.05262499999999,
+        "label": "Kişisel bilgiler: form alanları ve kendini tanıtma",
+        "anchors": [
+          "r19-t177-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-179",
+    "planId": "078f38f6a891cd0548f4c13db95a844e66acb65304e7521b5503e22f445130b0",
+    "assetId": "b314d0e7d6095300627e470bcf260716f8f15cb0a857f3cb924c27cc44ccb3e9",
+    "guideSha256": "1182b5d1c9abe56fb717bb80ab55a466004263011a1ae47df2ed5a9ba44505e2",
+    "mp3Sha256": "d3f9bbc6ca2f1a6e06ef7e5807e661c4216ce035c3ea0d91e7e47208ddfaac7f",
+    "mp3Bytes": 772124,
+    "seconds": 77.14708333333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 37.036125,
+        "label": "Sofrada davranış ve yemek takımı",
+        "anchors": [
+          "r19-t179-n001",
+          "r19-t179-n002"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 37.226124999999996,
+        "end": 77.14708333333333,
+        "label": "Sofrada davranış ve yemek takımı",
+        "anchors": [
+          "r19-t179-n003",
+          "r19-t179-n004",
+          "r19-t179-n005"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-181",
+    "planId": "e98205fdf13010960b2d6e3c5be64298b8ba58991ff1c52420833ab52f41bf9e",
+    "assetId": "3c6c9df0ce3f607295e36dcc0a6a1e7b9c3cb18fa62df62cd6862cf3ffd01d96",
+    "guideSha256": "f0394c19997f2a81858a0827e22475a114e1853f02dd1deb31c1045b78da3ddf",
+    "mp3Sha256": "6d0a85151ac855908474f0b4b5efb36e17b55bb6c900620e453ce321c49de5f0",
+    "mp3Bytes": 799964,
+    "seconds": 79.94020833333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 54.67208333333333,
+        "label": "Çevre ve toplum: hedefleri ve önlemleri anlatmak",
+        "anchors": [
+          "r19-t181-n001",
+          "r19-t181-n002",
+          "r19-t181-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 54.86208333333333,
+        "end": 79.94020833333333,
+        "label": "Çevre ve toplum: hedefleri ve önlemleri anlatmak",
+        "anchors": [
+          "r19-t181-n004"
+        ]
+      }
+    ]
+  },
+  {
+    "topicCode": "R19-T-183",
+    "planId": "ee7f4e2e7dad849408835ccf28da66669f7e7a51f06dec5459eaf2219f8e6062",
+    "assetId": "e5821739323c320fdee1cc83ac538e7caec418d39272a68d7bb2b66793c51c0b",
+    "guideSha256": "1f0a9ac204be36693a621aa11c63e91aee97e2141f28e2a3cb5751f5bdfd8857",
+    "mp3Sha256": "8432ed9f070105cc92ad9697aa59d58eb0a33b0633e9f6f3fee4e4636f8575ab",
+    "mp3Bytes": 1326524,
+    "seconds": 132.5955833333333,
+    "cues": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 55.54,
+        "label": "Bilgisayar ve parçaları",
+        "anchors": [
+          "r19-t183-n001",
+          "r19-t183-n002",
+          "r19-t183-n003"
+        ]
+      },
+      {
+        "index": 1,
+        "start": 55.73,
+        "end": 81.70920833333332,
+        "label": "Telefon ve basın",
+        "anchors": [
+          "r19-t183-n004",
+          "r19-t183-n005"
+        ]
+      },
+      {
+        "index": 2,
+        "start": 81.89920833333332,
+        "end": 132.5955833333333,
+        "label": "Telefon ve basın",
+        "anchors": [
+          "r19-t183-n006"
+        ]
+      }
+    ]
+  }
+]

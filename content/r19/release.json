@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "edition": "R19",
+  "edition_id": "45c52e21-1a5e-5055-b1e5-2d3035261c68",
+  "curriculum_id": "a1eeff47-0d7a-506a-99c0-4f51edd44b57",
+  "stage": "SOURCE_PACKAGE_COMPLETE",
+  "source_lock": {
+    "pdf_sha256": "b61fecdc39df92c709ca76efbe945e7b04bcff672236c4f442d59611208471a7",
+    "corpus_sha256": "1056b5175ac1e32c9b78012252e8f3babfa742906372151dbb129108f36089e7",
+    "authoring_sha256": "5e34e4fa9f36c261c5c3978f90b4dd530931ba4683ce601ca2049dee04d7809d",
+    "assessment_sha256": "5f35f01e1b237f4ce9debb28ce0d96384a0fb51436a43f8c37c98f6f5b2c9403"
+  },
+  "objectives_sha256": "5604636a2f95c3de0a20adc6e03405559dffc19088453cae6e79e7bb942ff18e",
+  "counts": {
+    "chapters": 16,
+    "topics": 183,
+    "objectives": 404,
+    "teaching_nodes": 2155,
+    "all_nodes": 2337,
+    "diagrams": 6
+  },
+  "app_integrated": false,
+  "production_published": false
+}

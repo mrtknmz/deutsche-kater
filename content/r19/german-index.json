@@ -1,0 +1,1293 @@
+[
+  {
+    "term": "abhängen von",
+    "topic_ids": [
+      "r19-t100",
+      "r19-t156"
+    ]
+  },
+  {
+    "term": "achten auf",
+    "topic_ids": [
+      "r19-t179",
+      "r19-t161",
+      "r19-t107"
+    ]
+  },
+  {
+    "term": "Adjektivdeklination",
+    "topic_ids": [
+      "r19-t058",
+      "r19-t060",
+      "r19-t061",
+      "r19-t062"
+    ]
+  },
+  {
+    "term": "Adjektive mit Präpositionen",
+    "topic_ids": [
+      "r19-t172",
+      "r19-t173"
+    ]
+  },
+  {
+    "term": "Akkusativ",
+    "topic_ids": [
+      "r19-t010",
+      "r19-t027",
+      "r19-t036",
+      "r19-t155",
+      "r19-t081",
+      "r19-t157",
+      "r19-t112",
+      "r19-t161",
+      "r19-t146"
+    ]
+  },
+  {
+    "term": "als",
+    "topic_ids": [
+      "r19-t093",
+      "r19-t063",
+      "r19-t086",
+      "r19-t158",
+      "r19-t126"
+    ]
+  },
+  {
+    "term": "als ob",
+    "topic_ids": [
+      "r19-t086"
+    ]
+  },
+  {
+    "term": "am / um / im",
+    "topic_ids": [
+      "r19-t047",
+      "r19-t048"
+    ]
+  },
+  {
+    "term": "an … entlang",
+    "topic_ids": [
+      "r19-t045",
+      "r19-t046"
+    ]
+  },
+  {
+    "term": "anstatt / statt",
+    "topic_ids": [
+      "r19-t104"
+    ]
+  },
+  {
+    "term": "Artikel",
+    "topic_ids": [
+      "r19-t007",
+      "r19-t009",
+      "r19-t010"
+    ]
+  },
+  {
+    "term": "aufgrund",
+    "topic_ids": [
+      "r19-t091",
+      "r19-t116"
+    ]
+  },
+  {
+    "term": "aus / von",
+    "topic_ids": [
+      "r19-t041",
+      "r19-t044"
+    ]
+  },
+  {
+    "term": "außerhalb",
+    "topic_ids": [
+      "r19-t046",
+      "r19-t057"
+    ]
+  },
+  {
+    "term": "beachten / achten auf",
+    "topic_ids": [
+      "r19-t179",
+      "r19-t161",
+      "r19-t107"
+    ]
+  },
+  {
+    "term": "bei / zu",
+    "topic_ids": [
+      "r19-t041",
+      "r19-t043"
+    ]
+  },
+  {
+    "term": "bestimmter Artikel",
+    "topic_ids": [
+      "r19-t009",
+      "r19-t010"
+    ]
+  },
+  {
+    "term": "bevor / ehe",
+    "topic_ids": [
+      "r19-t093",
+      "r19-t116"
+    ]
+  },
+  {
+    "term": "bis / bis zu",
+    "topic_ids": [
+      "r19-t055",
+      "r19-t051"
+    ]
+  },
+  {
+    "term": "brauchen + zu",
+    "topic_ids": [
+      "r19-t102",
+      "r19-t080"
+    ]
+  },
+  {
+    "term": "Brüche und Prozentangaben",
+    "topic_ids": [
+      "r19-t182"
+    ]
+  },
+  {
+    "term": "da / weil",
+    "topic_ids": [
+      "r19-t091",
+      "r19-t093"
+    ]
+  },
+  {
+    "term": "da(r)-",
+    "topic_ids": [
+      "r19-t165",
+      "r19-t168"
+    ]
+  },
+  {
+    "term": "damit",
+    "topic_ids": [
+      "r19-t094",
+      "r19-t104"
+    ]
+  },
+  {
+    "term": "darauf / worauf",
+    "topic_ids": [
+      "r19-t165",
+      "r19-t168"
+    ]
+  },
+  {
+    "term": "dass",
+    "topic_ids": [
+      "r19-t090",
+      "r19-t103",
+      "r19-t155",
+      "r19-t159"
+    ]
+  },
+  {
+    "term": "Dativ",
+    "topic_ids": [
+      "r19-t010",
+      "r19-t027",
+      "r19-t028",
+      "r19-t155",
+      "r19-t156",
+      "r19-t157",
+      "r19-t112",
+      "r19-t159",
+      "r19-t161",
+      "r19-t162",
+      "r19-t147"
+    ]
+  },
+  {
+    "term": "Dativ im Passiv",
+    "topic_ids": [
+      "r19-t110",
+      "r19-t111"
+    ]
+  },
+  {
+    "term": "Dativ Plural",
+    "topic_ids": [
+      "r19-t008",
+      "r19-t011"
+    ]
+  },
+  {
+    "term": "demonstrative Artikel",
+    "topic_ids": [
+      "r19-t017"
+    ]
+  },
+  {
+    "term": "denen",
+    "topic_ids": [
+      "r19-t097",
+      "r19-t098"
+    ]
+  },
+  {
+    "term": "denn",
+    "topic_ids": [
+      "r19-t089",
+      "r19-t091"
+    ]
+  },
+  {
+    "term": "der gleiche / derselbe",
+    "topic_ids": [
+      "r19-t021",
+      "r19-t022"
+    ]
+  },
+  {
+    "term": "deren",
+    "topic_ids": [
+      "r19-t100"
+    ]
+  },
+  {
+    "term": "deshalb / deswegen",
+    "topic_ids": [
+      "r19-t091"
+    ]
+  },
+  {
+    "term": "dessen",
+    "topic_ids": [
+      "r19-t100"
+    ]
+  },
+  {
+    "term": "dieser",
+    "topic_ids": [
+      "r19-t017"
+    ]
+  },
+  {
+    "term": "doch",
+    "topic_ids": [
+      "r19-t002",
+      "r19-t125",
+      "r19-t160"
+    ]
+  },
+  {
+    "term": "Doppelkonnektoren",
+    "topic_ids": [
+      "r19-t095"
+    ]
+  },
+  {
+    "term": "durch / von im Passiv",
+    "topic_ids": [
+      "r19-t112",
+      "r19-t109"
+    ]
+  },
+  {
+    "term": "dürfen",
+    "topic_ids": [
+      "r19-t030",
+      "r19-t073"
+    ]
+  },
+  {
+    "term": "ein / kein / mein",
+    "topic_ids": [
+      "r19-t009",
+      "r19-t014",
+      "r19-t061"
+    ]
+  },
+  {
+    "term": "einander / miteinander",
+    "topic_ids": [
+      "r19-t020",
+      "r19-t171"
+    ]
+  },
+  {
+    "term": "Einladung",
+    "topic_ids": [
+      "r19-t131",
+      "r19-t132",
+      "r19-t133",
+      "r19-t135"
+    ]
+  },
+  {
+    "term": "entlang",
+    "topic_ids": [
+      "r19-t045",
+      "r19-t046",
+      "r19-t057"
+    ]
+  },
+  {
+    "term": "entweder … oder",
+    "topic_ids": [
+      "r19-t095"
+    ]
+  },
+  {
+    "term": "Erfahrungsbericht",
+    "topic_ids": [
+      "r19-t137",
+      "r19-t138",
+      "r19-t139"
+    ]
+  },
+  {
+    "term": "Ersatzinfinitiv",
+    "topic_ids": [
+      "r19-t080",
+      "r19-t105"
+    ]
+  },
+  {
+    "term": "es",
+    "topic_ids": [
+      "r19-t018",
+      "r19-t019",
+      "r19-t022",
+      "r19-t127",
+      "r19-t155",
+      "r19-t156",
+      "r19-t081",
+      "r19-t157",
+      "r19-t091",
+      "r19-t100",
+      "r19-t112",
+      "r19-t158",
+      "r19-t159",
+      "r19-t160",
+      "r19-t145",
+      "r19-t146",
+      "r19-t147"
+    ]
+  },
+  {
+    "term": "es gibt",
+    "topic_ids": [
+      "r19-t019",
+      "r19-t022",
+      "r19-t112"
+    ]
+  },
+  {
+    "term": "etwas Süßes",
+    "topic_ids": [
+      "r19-t067",
+      "r19-t069"
+    ]
+  },
+  {
+    "term": "Filmvorstellung",
+    "topic_ids": [
+      "r19-t148",
+      "r19-t149"
+    ]
+  },
+  {
+    "term": "Fragewörter",
+    "topic_ids": [
+      "r19-t002",
+      "r19-t015"
+    ]
+  },
+  {
+    "term": "für + Akkusativ",
+    "topic_ids": [
+      "r19-t036",
+      "r19-t037",
+      "r19-t053",
+      "r19-t155"
+    ]
+  },
+  {
+    "term": "Futur I",
+    "topic_ids": [
+      "r19-t078",
+      "r19-t087"
+    ]
+  },
+  {
+    "term": "Futur II",
+    "topic_ids": [
+      "r19-t079"
+    ]
+  },
+  {
+    "term": "ge- / Partizip II",
+    "topic_ids": [
+      "r19-t071",
+      "r19-t080"
+    ]
+  },
+  {
+    "term": "gegenüber",
+    "topic_ids": [
+      "r19-t045",
+      "r19-t057"
+    ]
+  },
+  {
+    "term": "Genitiv",
+    "topic_ids": [
+      "r19-t010",
+      "r19-t056",
+      "r19-t057"
+    ]
+  },
+  {
+    "term": "geworden / worden",
+    "topic_ids": [
+      "r19-t109"
+    ]
+  },
+  {
+    "term": "Gradwörter",
+    "topic_ids": [
+      "r19-t066"
+    ]
+  },
+  {
+    "term": "haben / sein im Perfekt",
+    "topic_ids": [
+      "r19-t071",
+      "r19-t080"
+    ]
+  },
+  {
+    "term": "hätte / wäre",
+    "topic_ids": [
+      "r19-t082",
+      "r19-t085"
+    ]
+  },
+  {
+    "term": "Imperativ",
+    "topic_ids": [
+      "r19-t031",
+      "r19-t032"
+    ]
+  },
+  {
+    "term": "Indefinitpronomen",
+    "topic_ids": [
+      "r19-t018"
+    ]
+  },
+  {
+    "term": "indem",
+    "topic_ids": [
+      "r19-t094"
+    ]
+  },
+  {
+    "term": "indirekte Fragen",
+    "topic_ids": [
+      "r19-t096"
+    ]
+  },
+  {
+    "term": "Infinitiv ohne zu",
+    "topic_ids": [
+      "r19-t030",
+      "r19-t033"
+    ]
+  },
+  {
+    "term": "Infinitiv Perfekt",
+    "topic_ids": [
+      "r19-t105"
+    ]
+  },
+  {
+    "term": "Infinitivgruppen und Komma",
+    "topic_ids": [
+      "r19-t106"
+    ]
+  },
+  {
+    "term": "innerhalb",
+    "topic_ids": [
+      "r19-t046",
+      "r19-t057"
+    ]
+  },
+  {
+    "term": "Interrogativartikel",
+    "topic_ids": [
+      "r19-t015",
+      "r19-t017"
+    ]
+  },
+  {
+    "term": "ja / nein / doch",
+    "topic_ids": [
+      "r19-t002"
+    ]
+  },
+  {
+    "term": "Jahreszahlen",
+    "topic_ids": [
+      "r19-t070",
+      "r19-t048"
+    ]
+  },
+  {
+    "term": "je … desto / umso",
+    "topic_ids": [
+      "r19-t095"
+    ]
+  },
+  {
+    "term": "jemand / niemand",
+    "topic_ids": [
+      "r19-t018"
+    ]
+  },
+  {
+    "term": "Kasus",
+    "topic_ids": [
+      "r19-t010",
+      "r19-t027"
+    ]
+  },
+  {
+    "term": "kein / nicht",
+    "topic_ids": [
+      "r19-t003",
+      "r19-t004"
+    ]
+  },
+  {
+    "term": "Komparativ",
+    "topic_ids": [
+      "r19-t063",
+      "r19-t064",
+      "r19-t065"
+    ]
+  },
+  {
+    "term": "Komposita",
+    "topic_ids": [
+      "r19-t007",
+      "r19-t121"
+    ]
+  },
+  {
+    "term": "Konjunktiv II",
+    "topic_ids": [
+      "r19-t082",
+      "r19-t085",
+      "r19-t081"
+    ]
+  },
+  {
+    "term": "können",
+    "topic_ids": [
+      "r19-t030",
+      "r19-t073"
+    ]
+  },
+  {
+    "term": "lassen",
+    "topic_ids": [
+      "r19-t033",
+      "r19-t034",
+      "r19-t080",
+      "r19-t112",
+      "r19-t158",
+      "r19-t146"
+    ]
+  },
+  {
+    "term": "liegen / legen",
+    "topic_ids": [
+      "r19-t039",
+      "r19-t040"
+    ]
+  },
+  {
+    "term": "man",
+    "topic_ids": [
+      "r19-t018",
+      "r19-t110",
+      "r19-t127",
+      "r19-t155",
+      "r19-t081",
+      "r19-t112",
+      "r19-t158",
+      "r19-t159",
+      "r19-t160",
+      "r19-t180",
+      "r19-t145",
+      "r19-t161",
+      "r19-t146"
+    ]
+  },
+  {
+    "term": "Modalpartikeln",
+    "topic_ids": [
+      "r19-t125"
+    ]
+  },
+  {
+    "term": "Modalverben",
+    "topic_ids": [
+      "r19-t030",
+      "r19-t073",
+      "r19-t084"
+    ]
+  },
+  {
+    "term": "Modalverben im Passiv",
+    "topic_ids": [
+      "r19-t111"
+    ]
+  },
+  {
+    "term": "mögen / möchten",
+    "topic_ids": [
+      "r19-t030",
+      "r19-t073",
+      "r19-t083"
+    ]
+  },
+  {
+    "term": "müssen / nicht müssen",
+    "topic_ids": [
+      "r19-t030",
+      "r19-t102"
+    ]
+  },
+  {
+    "term": "n-Deklination",
+    "topic_ids": [
+      "r19-t011"
+    ]
+  },
+  {
+    "term": "nach / zu / in",
+    "topic_ids": [
+      "r19-t041",
+      "r19-t043"
+    ]
+  },
+  {
+    "term": "Nebensatz",
+    "topic_ids": [
+      "r19-t090",
+      "r19-t089"
+    ]
+  },
+  {
+    "term": "Negation",
+    "topic_ids": [
+      "r19-t003",
+      "r19-t004",
+      "r19-t006"
+    ]
+  },
+  {
+    "term": "nicht nur … sondern auch",
+    "topic_ids": [
+      "r19-t095"
+    ]
+  },
+  {
+    "term": "Nomen-Verb-Verbindungen",
+    "topic_ids": [
+      "r19-t175",
+      "r19-t176"
+    ]
+  },
+  {
+    "term": "Nominalisierung",
+    "topic_ids": [
+      "r19-t115",
+      "r19-t116"
+    ]
+  },
+  {
+    "term": "Nominativ",
+    "topic_ids": [
+      "r19-t010",
+      "r19-t027"
+    ]
+  },
+  {
+    "term": "Nullartikel",
+    "topic_ids": [
+      "r19-t009",
+      "r19-t062"
+    ]
+  },
+  {
+    "term": "ob",
+    "topic_ids": [
+      "r19-t096",
+      "r19-t159",
+      "r19-t160",
+      "r19-t161"
+    ]
+  },
+  {
+    "term": "obwohl / trotzdem / trotz",
+    "topic_ids": [
+      "r19-t092",
+      "r19-t116"
+    ]
+  },
+  {
+    "term": "ohne … zu",
+    "topic_ids": [
+      "r19-t104"
+    ]
+  },
+  {
+    "term": "Ordnungszahlen",
+    "topic_ids": [
+      "r19-t050",
+      "r19-t048"
+    ]
+  },
+  {
+    "term": "Partizip I",
+    "topic_ids": [
+      "r19-t117",
+      "r19-t112"
+    ]
+  },
+  {
+    "term": "Partizip II als Adjektiv",
+    "topic_ids": [
+      "r19-t117"
+    ]
+  },
+  {
+    "term": "Passiv",
+    "topic_ids": [
+      "r19-t108",
+      "r19-t109",
+      "r19-t113",
+      "r19-t112"
+    ]
+  },
+  {
+    "term": "Perfekt",
+    "topic_ids": [
+      "r19-t070",
+      "r19-t071"
+    ]
+  },
+  {
+    "term": "Personalpronomen",
+    "topic_ids": [
+      "r19-t013"
+    ]
+  },
+  {
+    "term": "Plusquamperfekt",
+    "topic_ids": [
+      "r19-t076"
+    ]
+  },
+  {
+    "term": "Possessivartikel",
+    "topic_ids": [
+      "r19-t014"
+    ]
+  },
+  {
+    "term": "Präpositionen mit Dativ",
+    "topic_ids": [
+      "r19-t036",
+      "r19-t037"
+    ]
+  },
+  {
+    "term": "Präpositionen mit Genitiv",
+    "topic_ids": [
+      "r19-t056",
+      "r19-t057"
+    ]
+  },
+  {
+    "term": "Präsens",
+    "topic_ids": [
+      "r19-t023",
+      "r19-t078"
+    ]
+  },
+  {
+    "term": "Präteritum",
+    "topic_ids": [
+      "r19-t072",
+      "r19-t073"
+    ]
+  },
+  {
+    "term": "Pronominaladverbien",
+    "topic_ids": [
+      "r19-t165",
+      "r19-t168"
+    ]
+  },
+  {
+    "term": "Reflexivpronomen",
+    "topic_ids": [
+      "r19-t020"
+    ]
+  },
+  {
+    "term": "Relativpronomen",
+    "topic_ids": [
+      "r19-t097",
+      "r19-t098"
+    ]
+  },
+  {
+    "term": "Relativsatz mit Präposition",
+    "topic_ids": [
+      "r19-t099",
+      "r19-t100"
+    ]
+  },
+  {
+    "term": "schon / erst",
+    "topic_ids": [
+      "r19-t050"
+    ]
+  },
+  {
+    "term": "schwache Adjektivdeklination",
+    "topic_ids": [
+      "r19-t060"
+    ]
+  },
+  {
+    "term": "sein + Partizip II",
+    "topic_ids": [
+      "r19-t108",
+      "r19-t109"
+    ]
+  },
+  {
+    "term": "seit / seitdem",
+    "topic_ids": [
+      "r19-t047",
+      "r19-t055",
+      "r19-t093"
+    ]
+  },
+  {
+    "term": "seitdem",
+    "topic_ids": [
+      "r19-t093",
+      "r19-t055"
+    ]
+  },
+  {
+    "term": "sich erholen von",
+    "topic_ids": [
+      "r19-t170",
+      "r19-t171"
+    ]
+  },
+  {
+    "term": "sich gewöhnen an",
+    "topic_ids": [
+      "r19-t171",
+      "r19-t170"
+    ]
+  },
+  {
+    "term": "sich lassen",
+    "topic_ids": [
+      "r19-t113",
+      "r19-t080"
+    ]
+  },
+  {
+    "term": "sitzen / setzen",
+    "topic_ids": [
+      "r19-t039",
+      "r19-t040"
+    ]
+  },
+  {
+    "term": "sobald / solange",
+    "topic_ids": [
+      "r19-t093",
+      "r19-t116"
+    ]
+  },
+  {
+    "term": "sollen",
+    "topic_ids": [
+      "r19-t030",
+      "r19-t073",
+      "r19-t084"
+    ]
+  },
+  {
+    "term": "sowohl … als auch",
+    "topic_ids": [
+      "r19-t095"
+    ]
+  },
+  {
+    "term": "ss / ß",
+    "topic_ids": [
+      "r19-t123"
+    ]
+  },
+  {
+    "term": "starke Adjektivdeklination",
+    "topic_ids": [
+      "r19-t062"
+    ]
+  },
+  {
+    "term": "Stellung der Objekte",
+    "topic_ids": [
+      "r19-t028",
+      "r19-t029"
+    ]
+  },
+  {
+    "term": "Superlativ",
+    "topic_ids": [
+      "r19-t063",
+      "r19-t064"
+    ]
+  },
+  {
+    "term": "telc Deutsch B2",
+    "topic_ids": [
+      "r19-t144",
+      "r19-t154"
+    ]
+  },
+  {
+    "term": "trennbare Verben",
+    "topic_ids": [
+      "r19-t024",
+      "r19-t025",
+      "r19-t071"
+    ]
+  },
+  {
+    "term": "trotz",
+    "topic_ids": [
+      "r19-t092",
+      "r19-t056",
+      "r19-t057"
+    ]
+  },
+  {
+    "term": "Uhrzeit und Datum",
+    "topic_ids": [
+      "r19-t048",
+      "r19-t049",
+      "r19-t050"
+    ]
+  },
+  {
+    "term": "um … zu",
+    "topic_ids": [
+      "r19-t104"
+    ]
+  },
+  {
+    "term": "Umlaut",
+    "topic_ids": [
+      "r19-t123",
+      "r19-t127"
+    ]
+  },
+  {
+    "term": "unbestimmter Artikel",
+    "topic_ids": [
+      "r19-t009",
+      "r19-t061"
+    ]
+  },
+  {
+    "term": "V2",
+    "topic_ids": [
+      "r19-t001",
+      "r19-t005"
+    ]
+  },
+  {
+    "term": "Verbvalenz",
+    "topic_ids": [
+      "r19-t027",
+      "r19-t171"
+    ]
+  },
+  {
+    "term": "Verweiswörter",
+    "topic_ids": [
+      "r19-t124"
+    ]
+  },
+  {
+    "term": "von … bis",
+    "topic_ids": [
+      "r19-t051",
+      "r19-t055"
+    ]
+  },
+  {
+    "term": "Vorfeld",
+    "topic_ids": [
+      "r19-t001",
+      "r19-t006"
+    ]
+  },
+  {
+    "term": "Vorgangspassiv",
+    "topic_ids": [
+      "r19-t108"
+    ]
+  },
+  {
+    "term": "war / hatte",
+    "topic_ids": [
+      "r19-t070",
+      "r19-t072"
+    ]
+  },
+  {
+    "term": "wäre gewesen",
+    "topic_ids": [
+      "r19-t085"
+    ]
+  },
+  {
+    "term": "warten auf",
+    "topic_ids": [
+      "r19-t163",
+      "r19-t168"
+    ]
+  },
+  {
+    "term": "was als Relativwort",
+    "topic_ids": [
+      "r19-t101"
+    ]
+  },
+  {
+    "term": "was für / welcher",
+    "topic_ids": [
+      "r19-t015",
+      "r19-t017"
+    ]
+  },
+  {
+    "term": "Wechselpräpositionen",
+    "topic_ids": [
+      "r19-t038",
+      "r19-t042"
+    ]
+  },
+  {
+    "term": "weder … noch",
+    "topic_ids": [
+      "r19-t095"
+    ]
+  },
+  {
+    "term": "wegen",
+    "topic_ids": [
+      "r19-t091",
+      "r19-t057"
+    ]
+  },
+  {
+    "term": "weil",
+    "topic_ids": [
+      "r19-t090",
+      "r19-t091",
+      "r19-t155",
+      "r19-t159",
+      "r19-t160"
+    ]
+  },
+  {
+    "term": "wenn / als",
+    "topic_ids": [
+      "r19-t093"
+    ]
+  },
+  {
+    "term": "wenn / falls",
+    "topic_ids": [
+      "r19-t081",
+      "r19-t103"
+    ]
+  },
+  {
+    "term": "wer / wen / wem",
+    "topic_ids": [
+      "r19-t015",
+      "r19-t016"
+    ]
+  },
+  {
+    "term": "werden",
+    "topic_ids": [
+      "r19-t078",
+      "r19-t108",
+      "r19-t109",
+      "r19-t112",
+      "r19-t159"
+    ]
+  },
+  {
+    "term": "wie / als",
+    "topic_ids": [
+      "r19-t063",
+      "r19-t064"
+    ]
+  },
+  {
+    "term": "wo / wohin / woher",
+    "topic_ids": [
+      "r19-t041",
+      "r19-t044"
+    ]
+  },
+  {
+    "term": "wo(r)-",
+    "topic_ids": [
+      "r19-t165",
+      "r19-t168"
+    ]
+  },
+  {
+    "term": "wollen",
+    "topic_ids": [
+      "r19-t030",
+      "r19-t073"
+    ]
+  },
+  {
+    "term": "worden",
+    "topic_ids": [
+      "r19-t109"
+    ]
+  },
+  {
+    "term": "Wortbildung",
+    "topic_ids": [
+      "r19-t118",
+      "r19-t119",
+      "r19-t120",
+      "r19-t121"
+    ]
+  },
+  {
+    "term": "würde + Infinitiv",
+    "topic_ids": [
+      "r19-t082",
+      "r19-t087"
+    ]
+  },
+  {
+    "term": "zu",
+    "topic_ids": [
+      "r19-t041",
+      "r19-t102",
+      "r19-t104",
+      "r19-t155",
+      "r19-t091",
+      "r19-t158",
+      "r19-t159",
+      "r19-t160",
+      "r19-t126"
+    ]
+  },
+  {
+    "term": "zu-Infinitiv",
+    "topic_ids": [
+      "r19-t102",
+      "r19-t103",
+      "r19-t106"
+    ]
+  },
+  {
+    "term": "zum Trotz",
+    "topic_ids": [
+      "r19-t056"
+    ]
+  },
+  {
+    "term": "Zustandspassiv",
+    "topic_ids": [
+      "r19-t108",
+      "r19-t109"
+    ]
+  },
+  {
+    "term": "zweiteilige Konnektoren",
+    "topic_ids": [
+      "r19-t095"
+    ]
+  },
+  {
+    "term": "Konjunktiv I",
+    "topic_ids": [
+      "r19-t088",
+      "r19-t081"
+    ]
+  },
+  {
+    "term": "indirekte Rede",
+    "topic_ids": [
+      "r19-t088"
+    ]
+  },
+  {
+    "term": "sei / habe / werde",
+    "topic_ids": [
+      "r19-t088"
+    ]
+  },
+  {
+    "term": "haben + zu",
+    "topic_ids": [
+      "r19-t107"
+    ]
+  },
+  {
+    "term": "sein + zu",
+    "topic_ids": [
+      "r19-t107"
+    ]
+  },
+  {
+    "term": "Ersatzinfinitiv: Oberfeld",
+    "topic_ids": [
+      "r19-t035"
+    ]
+  }
+]

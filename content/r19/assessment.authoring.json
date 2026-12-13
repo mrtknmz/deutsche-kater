@@ -1,0 +1,1694 @@
+{
+  "schema_version": 1,
+  "edition": "R19",
+  "source_corpus_sha256": "1056b5175ac1e32c9b78012252e8f3babfa742906372151dbb129108f36089e7",
+  "policy": {
+    "cefr_without_explicit_source": null,
+    "hard_prerequisites": [],
+    "reading_access": "all_topics_open",
+    "source_order": "advisory",
+    "closed_eligibility_is_not_an_authored_item": true,
+    "reading_or_self_report_is_not_mastery": true,
+    "text_or_tts_is_not_spoken_or_listening_assessment": true,
+    "open_feedback_never_sets_mastery": true,
+    "mastery_display": "bounded_practice_evidence_not_universal_language_proficiency"
+  },
+  "profiles": {
+    "FORM_MEANING": {
+      "allowed_tasks": [
+        "single_choice",
+        "controlled_gap",
+        "open_written_response",
+        "oral_self_practice"
+      ],
+      "closed_evidence_dimension": "written_form_meaning",
+      "closed_counts_toward_practice_state": true,
+      "open_feedback_only": true,
+      "review_profile": "R-GRAM"
+    },
+    "LEXICAL_CONTEXT": {
+      "allowed_tasks": [
+        "single_choice",
+        "context_match",
+        "controlled_gap",
+        "open_written_response",
+        "oral_self_practice"
+      ],
+      "closed_evidence_dimension": "written_lexical_context",
+      "closed_counts_toward_practice_state": true,
+      "open_feedback_only": true,
+      "review_profile": "R-LEX"
+    },
+    "READING_INTERPRETATION": {
+      "allowed_tasks": [
+        "single_choice",
+        "short_written_response"
+      ],
+      "closed_evidence_dimension": "reading_interpretation",
+      "closed_counts_toward_practice_state": true,
+      "open_feedback_only": true,
+      "review_profile": "R-SKILL"
+    },
+    "WRITTEN_COMMUNICATION": {
+      "allowed_tasks": [
+        "single_choice",
+        "open_written_response",
+        "message_revision"
+      ],
+      "closed_evidence_dimension": "supporting_knowledge_only",
+      "closed_counts_toward_practice_state": false,
+      "open_feedback_only": true,
+      "review_profile": "R-SKILL"
+    },
+    "SPOKEN_INTERACTION": {
+      "allowed_tasks": [
+        "single_choice",
+        "oral_self_practice",
+        "text_roleplay"
+      ],
+      "closed_evidence_dimension": "supporting_knowledge_only",
+      "closed_counts_toward_practice_state": false,
+      "open_feedback_only": true,
+      "review_profile": "R-SKILL"
+    }
+  },
+  "assignments": [
+    {
+      "key": "word_order.v2",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "word_order.verb_bracket",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.yes_no",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.time_information",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.location_goal",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "responses.negative_question",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "address.answer_person",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "negation.kein_nicht",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "negation.scope",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "negation.profession_contrast",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.accusative_valency",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.optional_object",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "articles.mass_portion",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "clauses.verb_final",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "clauses.fronted_subordinate",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "connectors.deshalb_main_clause",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "connectors.obwohl_trotz",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "negation.corrective_sondern",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "word_order.imperative_start",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.gender",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.derivational_gender",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.compound_head",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.female_profession",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.foto_variants",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.plural_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "articles.plural_case",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.dative_plural_n",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "quantity.paar_pair",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "articles.reference_status",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "articles.zero_article",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "case.roles_governors",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "case.predicative_nominative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "case.genitive_possession",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "articles.case_inflection",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "case.same_form_context",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.case_agreement_intro",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.weak_declension",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.mixed_name_heart",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.same_ending_number",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.nominalized_participle",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.herr_inflection",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "names.genitive_spelling",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "possession.von_dative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.naming_classifying",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "pronouns.person_case",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "pronouns.nonhuman_reference",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "address.formal_plural_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "pronouns.neutral_demonstrative_style",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "possessives.owner_root",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "possessives.owned_noun_ending",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "possessives.euer_stem",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "possessives.determiner_slot",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "possessives.formal_capitalization",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.person_case",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.which_vs_kind",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.was_fuer_case",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.nonperson_dative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "determiners.which_this_inflection",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.short_answer_case",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "demonstratives.independent_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "indefinite.man",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "indefinite.person_thing",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "indefinite.case_variants",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "es.weather_subject",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "es.vorfeld_placeholder",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "es.true_subject_agreement",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "es.correlate_clause",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "es.existential_accusative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reflexive.case_frame",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reflexive.person_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reflexive.lexical_frame",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "dative.benefit_possession",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reflexive.ansehen_frame",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reflexive.reciprocal",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "sentence_type.formal_question_request",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.collective_geschirr",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "pronouns.sameness_reference",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "pronouns.sameness_inflection",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prepositional.person_thing",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "es.concern_frame",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "es.definition_frame",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "pronouns.proposition_reference",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "tense.presens_time",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.regular_present",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.eln_ern_stems",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.connecting_e",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.sibilant_du",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.present_stem_changes",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.sein_haben_werden",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prefixes.clause_placement",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prefixes.meaning_stress",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "orthography.kennenlernen",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verb_forms.participle_patterns",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verb_forms.prefix_participle",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verb_forms.ieren_derivation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "perfect.distinct_choices",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "perfect.modal_double_infinitive",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "daily.arrival_departure",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "daily.wake_rise",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "daily.return_mode",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "daily.open_close",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "daily.moving_clothing",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "verbs.stop_end_frames",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.language_telling_speaking",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "narrative.daily_sequence",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prepositions.time_before_after",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.treffen_frames",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.prepositional_valency",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.boring_bored_frames",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.boring_bored",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.dative_experiencer",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "agreement.dative_frames",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.gehoeren_dative_owner",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "es.wellbeing_dative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "double_objects.roles",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "double_objects.noun_order",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "double_objects.pronoun_order",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "double_objects.mixed_order",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.narrate_explain",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "modals.bare_infinitive",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "modals.function_choice",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "modals.want_like_politeness",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "modals.negative_obligation_permission",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.brauchen_negative_zu",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "modals.should_advice",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "imperative.person_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "imperative.final_e",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "imperative.stem_vowels",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "imperative.sein",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "imperative.politeness",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "lassen.causative_permission",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "lassen.accusative_role",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "lassen.leave_in_place",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "lassen.perfect_frames",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "lassen.shared_proposal",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "perfect.modal_without_infinitive",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "perfect.modal_tense_contrast",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verb_cluster.modal_oberfeld",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verb_cluster.oberfeld_tense_mood",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "tense.prior_modal_event",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "mood.past_counterfactual_modal",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prepositions.fixed_accusative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prepositions.fixed_dative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "routes.through_past",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prepositions.without_ingredient_unit",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.dative_person_complement",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prepositions.two_way_location_goal",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prepositions.article_contractions",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "placement.state_action",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "placement.haengen_past",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "spatial.surface_height",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "placement.conjugation_patterns",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "spatial.nested_places",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "destination.country_article",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "origin.aus_von",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "destination.person_employer",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "home.location_destination",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "destination.conventional_places",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "spatial.opposite_position",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "routes.around",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "routes.along_case_order",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prepositions.boundaries_genitive",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.point_prepositions",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.since_duration",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.planned_duration",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.future_in",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.range_von_bis",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.until_boundary_case",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.ueber_duration_extent",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "temporal_clause.before_after",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "temporal_clause.since",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "dates.ordinal_inflection",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.clock_half",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.recurrence",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.duration_attachment",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "dates.ordinal_formation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.expectation_schon_erst",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "discourse.ja_attitude",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "time.from_on",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.after_reference_vs_in",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.in_completion_interval",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "comparison.replacement_statt",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "clothing.wear_put_on",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "opinion.meiner_meinung_nach",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.between_boundaries",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "temporal_clause.until_vs_before",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "trotz.fixed_dative_frame",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nominal.prepositional_complement",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "cause.reason_genitive",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "temporal_preposition.waehrend_standard",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "prepositions.genitive_visibility_exception",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "temporal.while_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "spatial.genitive_relative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "ability.gut_in_field",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "cause.occasion_evaluation_result",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "evidence.appearance_state",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reporting.laut_case",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reporting.zufolge_order_case",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "cause.dank_case_irony",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "formal.hinsichtlich",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "formal.kraft",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "evidence.anhand",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "instrument.mittels_vermittels",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "assistance.mithilfe_construction",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "replacement.action_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "effect.favour_against",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "time.binnen_case",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "lexis.contextual_meaning",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "lexis.anniversary_death_year",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "adjectives.attributive_predicative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.adverbial",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "participles.adjective_endings",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.weak_endings",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.multiple_modifiers",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.mixed_endings",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.plural_determiner",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "quantity.percent_form",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.strong_endings",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "articles.countable_singular_context",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "comparison.degree_meaning",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "comparison.als_wie",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "comparison.degree_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "comparison.attributive_inflection",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "preference.gern_degree",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "sensation.dative_temperature",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.nominalized_inflection",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "comparison.one_of_best",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "degree.modifiers",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.ellipsis_capitalization",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "quantity.viel_wenig_inflection",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "quantity.manche_variants",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "quantity.beide_weak",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "past.register_choice",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "past.sein_haben_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "years.reading",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "perfect.formation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "perfect.auxiliary_semantic_choice",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "perfect.auxiliary_variants",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.receive_buy",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "past.praeteritum_patterns",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verb_forms.principal_parts",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "past.modal_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.moegen_lexical_infinitive",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "mood.past_should_regret",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "narrative.week_timeline",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "quantity.minimum_vs_least",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "narrative.past_scene_present",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "destination.endpoint_entry",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "hearing.hoeren_zuhoeren",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "tense.plusquamperfekt",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "temporal_clause.nachdem_tense",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "connectors.cause_contrast",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "temporal_clause.threshold_duration",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "future.futur_one_formation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "future.futur_one_context",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "future.futur_two_formation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "future.futur_two_context",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "modals.epistemic_past",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "lassen.feasibility",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "condition.wenn_falls",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "condition.real_hypothetical",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "condition.verb_first",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "condition.es_sei_denn",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "mood.konjunktiv_two_now_future",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "mood.konjunktiv_two_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "politeness.desire_wish",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "politeness.request_suggestion",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "modals.proposal_inference",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "mood.past_unrealized_possibility",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "mood.past_counterfactual_condition",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "mood.past_wish",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "comparison.als_ob_order_time",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "comparison.als_ob_evidence_mood",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reported.future_from_past",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reported.source_mood",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reported.clause_order",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reported.deixis",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reported.konjunktiv_one_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reported.relative_time",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reported.passive_tense",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reported.replacement_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "connectors.coordination",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "clauses.content_dass",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.indirect_ob",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "connectors.cause_da",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "connectors.explanatory_naemlich",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "connectors.concession_main_clause",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "temporal_clause.als_wenn",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "purpose.um_zu_damit",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "method.indem_dadurch",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "result.sodass_purpose",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "result.degree_so_dass",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "connectors.paired_meaning_order",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "agreement.paired_subjects",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "connectors.zwar_aber",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "comparison.je_desto",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "orthography.geographic_adjectives",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.indirect_wh",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "questions.outer_punctuation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "relative.case_number",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "relative.order_commas",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "relative.preposition",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "relative.possession",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "relative.was_general",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "relative.was_clause",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "relative.wo_place_time",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.zu_formation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.actor",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.dass_choice",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.ohne",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.passive_modal",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.prior_active",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.prior_passive_state",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.comma_structure",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.attachment",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.haben_zu",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "infinitive.sein_zu",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "passive.process_state",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "passive.accusative_promotion",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "passive.impersonal_dative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "passive.meaning_limits",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "passive.tense_forms",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "werden.worden_geworden",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "passive.modal_form",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "passive.past_obligation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "passive.agent_means_cause",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "passive.recipient",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "reading.news_events",
+      "profile_id": "READING_INTERPRETATION"
+    },
+    {
+      "key": "relative.free_person",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nominal.event_roles",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nouns.infinitive_nominalization",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "nominal.clause_conversion",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "participles.one_formation_meaning",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "participles.free_modifier",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "participles.relative_expansion",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "pronouns.grammatical_natural_gender",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "derivation.person_nouns",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "derivation.adjective_meaning",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "adverbs.weise_scope",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "compounds.linking_elements",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "derivation.mechanisms",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "orthography.umlaut_meaning",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "orthography.s_ss_eszett",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "orthography.eszett_keyboard_caps",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "cohesion.reference",
+      "profile_id": "READING_INTERPRETATION"
+    },
+    {
+      "key": "discourse.doch_expectation",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "discourse.question_attention_guess",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "grammar.complement_adjunct",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "writing.register",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "writing.salutation_punctuation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "writing.argument_structure",
+      "profile_id": "WRITTEN_COMMUNICATION"
+    },
+    {
+      "key": "writing.summary_evaluation",
+      "profile_id": "WRITTEN_COMMUNICATION"
+    },
+    {
+      "key": "writing.formal_request",
+      "profile_id": "WRITTEN_COMMUNICATION"
+    },
+    {
+      "key": "writing.complaint",
+      "profile_id": "WRITTEN_COMMUNICATION"
+    },
+    {
+      "key": "writing.apology_new_time",
+      "profile_id": "WRITTEN_COMMUNICATION"
+    },
+    {
+      "key": "writing.invitation_details",
+      "profile_id": "WRITTEN_COMMUNICATION"
+    },
+    {
+      "key": "writing.invitation_response",
+      "profile_id": "WRITTEN_COMMUNICATION"
+    },
+    {
+      "key": "interaction.food_needs",
+      "profile_id": "SPOKEN_INTERACTION"
+    },
+    {
+      "key": "quantity.maximum_claim",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "housing.rent_scope",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "writing.experience_report",
+      "profile_id": "WRITTEN_COMMUNICATION"
+    },
+    {
+      "key": "interaction.agree_disagree",
+      "profile_id": "SPOKEN_INTERACTION"
+    },
+    {
+      "key": "condition.concessive_auch_wenn",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.think_opinion_recall",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "es.topic_frame",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "verbs.evaluation_halten_fuer",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "interaction.congratulate",
+      "profile_id": "SPOKEN_INTERACTION"
+    },
+    {
+      "key": "writing.promise_expectation",
+      "profile_id": "READING_INTERPRETATION"
+    },
+    {
+      "key": "verbs.correspond_dative",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "writing.task_requirements",
+      "profile_id": "READING_INTERPRETATION"
+    },
+    {
+      "key": "quantity.unit_symbols",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adverbs.emphasis_completeness",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "speaking.presentation_flow",
+      "profile_id": "SPOKEN_INTERACTION"
+    },
+    {
+      "key": "speaking.film_summary_evaluation",
+      "profile_id": "SPOKEN_INTERACTION"
+    },
+    {
+      "key": "opinion.observation_evidence",
+      "profile_id": "READING_INTERPRETATION"
+    },
+    {
+      "key": "interaction.reply_to_argument",
+      "profile_id": "SPOKEN_INTERACTION"
+    },
+    {
+      "key": "planning.negotiate_constraints",
+      "profile_id": "SPOKEN_INTERACTION"
+    },
+    {
+      "key": "planning.confirm_tasks",
+      "profile_id": "SPOKEN_INTERACTION"
+    },
+    {
+      "key": "interaction.phone",
+      "profile_id": "SPOKEN_INTERACTION"
+    },
+    {
+      "key": "lexis.possession_verbs",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "prepositional.clause_correlates",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "lexis.film_description",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "communication.partner_topic",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "communication.call_initiation",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "reflexive.understand_get_along",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.prepositional_frame",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.jealousy_envy",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "adjectives.gratitude_state_action",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "adjectives.surprise_horror",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "interest.wordclass_frames",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "collocations.noun_verb",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "idioms.body_literal_metaphoric",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "identity.fields_introduction",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "education.training_stages",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "employment.time_pay",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "verbs.achten_beachten",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "housing.shared_space",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "services.labels_fields",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "body.pain_agreement",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "lexis.environment_measures",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "quantity.fractions_approximation",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "agreement.quantity_groups",
+      "profile_id": "FORM_MEANING"
+    },
+    {
+      "key": "technology.devices_components",
+      "profile_id": "LEXICAL_CONTEXT"
+    },
+    {
+      "key": "media.press_types",
+      "profile_id": "LEXICAL_CONTEXT"
+    }
+  ],
+  "objective_relations": []
+}
